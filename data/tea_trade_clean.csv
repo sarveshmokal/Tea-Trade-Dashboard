@@ -1,0 +1,2670 @@
+Country (Tea Trade 2019 2022.csv),Tea Type,Tea_type filter,Trade Flow,Trade USD,Weight_Tons
+Afghanistan,Black Tea,False,Export,57171.22,52.0
+Afghanistan,Black Tea,False,Import,17307970.0,9063.0
+Afghanistan,Black Tea,False,Re-Export,57171.22,52.0
+Afghanistan,Green Tea,True,Export,341.12,0.0
+Afghanistan,Green Tea,True,Import,105801912.0,67192.0
+Afghanistan,Green Tea,True,Re-Export,341.12,0.0
+Albania,Black Tea,False,Import,33594.03,1.0
+Albania,Green Tea,True,Import,38818.32,2.0
+Albania,Black Tea,False,Import,84043.48,14.0
+Albania,Green Tea,True,Export,45405.65,4.0
+Albania,Green Tea,True,Import,138537.78,16.0
+Albania,Black Tea,False,Export,3202.24,0.0
+Albania,Black Tea,False,Import,26439.59,1.0
+Albania,Green Tea,True,Export,39098.16,3.0
+Albania,Green Tea,True,Import,81412.7,5.0
+Albania,Black Tea,False,Import,4115.23,0.0
+Albania,Green Tea,True,Import,6839.16,0.0
+Andorra,Black Tea,False,Import,23244.46,1.0
+Andorra,Green Tea,True,Import,406526.28,25.0
+Andorra,Black Tea,False,Import,24230.65,1.0
+Andorra,Green Tea,True,Import,372133.59,23.0
+Andorra,Black Tea,False,Import,33693.31,1.0
+Andorra,Green Tea,True,Import,254054.5,26.0
+Andorra,Black Tea,False,Import,25172.65,1.0
+Andorra,Green Tea,True,Import,408116.91,46.0
+Angola,Black Tea,False,Export,4935.01,5.0
+Angola,Black Tea,False,Import,5397196.88,1607.0
+Angola,Green Tea,True,Export,13723.13,15.0
+Angola,Green Tea,True,Import,962209.53,274.0
+Angola,Black Tea,False,Export,8683.26,2.0
+Angola,Black Tea,False,Import,1086032.81,273.0
+Angola,Black Tea,False,Re-Export,895.64,0.0
+Angola,Green Tea,True,Export,24249.81,3.0
+Angola,Green Tea,True,Import,453282.2,41.0
+Angola,Black Tea,False,Export,1488.72,0.0
+Angola,Black Tea,False,Import,2098358.81,689.0
+Angola,Black Tea,False,Re-Export,1251.99,0.0
+Angola,Green Tea,True,Export,8108.48,6.0
+Angola,Green Tea,True,Import,961120.59,274.0
+Angola,Black Tea,False,Export,2451.33,1.0
+Angola,Black Tea,False,Import,4180320.0,1215.0
+Angola,Black Tea,False,Re-Export,2015.79,0.0
+Angola,Green Tea,True,Export,4883.62,1.0
+Angola,Green Tea,True,Import,771412.69,275.0
+Antigua and Barbuda,Black Tea,False,Export,72.22,0.0
+Antigua and Barbuda,Black Tea,False,Import,156671.08,36.0
+Antigua and Barbuda,Black Tea,False,Re-Export,72.22,0.0
+Antigua and Barbuda,Green Tea,True,Import,139539.02,41.0
+Antigua and Barbuda,Black Tea,False,Import,135781.75,37.0
+Antigua and Barbuda,Green Tea,True,Import,105582.95,
+Antigua and Barbuda,Black Tea,False,Import,208126.77,50.0
+Antigua and Barbuda,Green Tea,True,Import,282970.91,97.0
+Antigua and Barbuda,Black Tea,False,Import,193171.34,40.0
+Antigua and Barbuda,Green Tea,True,Export,458.13,0.0
+Antigua and Barbuda,Green Tea,True,Import,152463.15,39.0
+Antigua and Barbuda,Green Tea,True,Re-Export,458.13,0.0
+Argentina,Black Tea,False,Export,85847328.13,74279.0
+Argentina,Black Tea,False,Import,1227613.5,185.0
+Argentina,Green Tea,True,Export,1840930.39,1043.0
+Argentina,Green Tea,True,Import,457653.63,133.0
+Argentina,Black Tea,False,Export,73607645.75,64725.0
+Argentina,Black Tea,False,Import,908707.75,215.0
+Argentina,Green Tea,True,Export,1757081.63,1253.0
+Argentina,Green Tea,True,Import,431871.59,101.0
+Argentina,Black Tea,False,Export,68113979.89,63775.0
+Argentina,Black Tea,False,Import,1255364.94,297.0
+Argentina,Green Tea,True,Export,671383.57,426.0
+Argentina,Green Tea,True,Import,666976.55,172.0
+Argentina,Black Tea,False,Export,75649282.13,68396.0
+Argentina,Black Tea,False,Import,2702514.5,593.0
+Argentina,Green Tea,True,Export,849551.83,521.0
+Argentina,Green Tea,True,Import,536472.06,69.0
+Armenia,Black Tea,False,Export,47161.34,11.0
+Armenia,Black Tea,False,Import,2063370.95,314.0
+Armenia,Green Tea,True,Export,7500.66,1.0
+Armenia,Green Tea,True,Import,464979.47,30.0
+Armenia,Green Tea,True,Re-Export,14.9,0.0
+Armenia,Black Tea,False,Export,21263.67,3.0
+Armenia,Black Tea,False,Import,2235163.9,350.0
+Armenia,Green Tea,True,Export,32833.73,37.0
+Armenia,Green Tea,True,Import,372009.83,155.0
+Armenia,Green Tea,True,Re-Export,54.57,0.0
+Armenia,Black Tea,False,Export,56438.78,36.0
+Armenia,Black Tea,False,Import,2428118.67,403.0
+Armenia,Green Tea,True,Export,72775.24,55.0
+Armenia,Green Tea,True,Import,418722.72,74.0
+Armenia,Black Tea,False,Export,518648.34,33.0
+Armenia,Black Tea,False,Import,2929599.63,353.0
+Armenia,Green Tea,True,Export,324704.42,129.0
+Armenia,Green Tea,True,Import,725788.89,156.0
+Aruba,Black Tea,False,Export,74.3,0.0
+Aruba,Black Tea,False,Import,329703.91,45.0
+Aruba,Green Tea,True,Export,16.76,0.0
+Aruba,Green Tea,True,Import,367721.76,33.0
+Aruba,Black Tea,False,Export,54748.6,2.0
+Aruba,Black Tea,False,Import,375007.26,46.0
+Aruba,Green Tea,True,Import,98313.41,22.0
+Aruba,Black Tea,False,Export,741.34,1.0
+Aruba,Black Tea,False,Import,375425.14,44.0
+Aruba,Green Tea,True,Export,452.51,0.0
+Aruba,Green Tea,True,Import,82222.9,17.0
+Aruba,Black Tea,False,Export,25683.8,1.0
+Aruba,Black Tea,False,Import,539720.11,67.0
+Aruba,Green Tea,True,Export,6.7,0.0
+Aruba,Green Tea,True,Import,84388.27,14.0
+Australia,Black Tea,False,Export,3577763.25,1028.0
+Australia,Black Tea,False,Import,92697892.0,12524.0
+Australia,Green Tea,True,Export,4634799.75,378.0
+Australia,Green Tea,True,Import,16812489.75,1472.0
+Australia,Black Tea,False,Export,3679065.88,889.0
+Australia,Black Tea,False,Import,90878284.0,10936.0
+Australia,Green Tea,True,Export,3358774.88,345.0
+Australia,Green Tea,True,Import,14426075.25,383.0
+Australia,Black Tea,False,Export,4965942.38,893.0
+Australia,Black Tea,False,Import,99040225.0,981.0
+Australia,Green Tea,True,Export,3138015.19,325.0
+Australia,Green Tea,True,Import,16254986.75,1335.0
+Australia,Black Tea,False,Export,4048422.0,688.0
+Australia,Black Tea,False,Import,107606628.0,12788.0
+Australia,Green Tea,True,Export,3314723.34,376.0
+Australia,Green Tea,True,Import,16538712.25,1331.0
+Austria,Black Tea,False,Export,6502958.52,789.0
+Austria,Black Tea,False,Import,19819872.5,2589.0
+Austria,Green Tea,True,Export,2473830.66,186.0
+Austria,Green Tea,True,Import,7969384.88,806.0
+Austria,Black Tea,False,Export,8442018.13,776.0
+Austria,Black Tea,False,Import,14618457.88,1965.0
+Austria,Green Tea,True,Export,4040686.34,372.0
+Austria,Green Tea,True,Import,6813624.0,586.0
+Austria,Black Tea,False,Export,6974320.53,790.0
+Austria,Black Tea,False,Import,17266338.75,2551.0
+Austria,Green Tea,True,Export,4584475.13,494.0
+Austria,Green Tea,True,Import,8064525.25,669.0
+Austria,Black Tea,False,Export,6779093.19,818.0
+Austria,Black Tea,False,Import,17343684.25,2481.0
+Austria,Green Tea,True,Export,4105616.55,445.0
+Austria,Green Tea,True,Import,7577279.0,714.0
+Azerbaijan,Black Tea,False,Export,9058205.84,1391.0
+Azerbaijan,Black Tea,False,Import,53961978.0,13833.0
+Azerbaijan,Green Tea,True,Export,452126.74,115.0
+Azerbaijan,Green Tea,True,Import,1087006.72,263.0
+Azerbaijan,Black Tea,False,Export,8979887.73,1253.0
+Azerbaijan,Black Tea,False,Import,54901630.0,13710.0
+Azerbaijan,Green Tea,True,Export,481486.84,104.0
+Azerbaijan,Green Tea,True,Import,1285522.44,275.0
+Azerbaijan,Black Tea,False,Export,8048256.8,1025.0
+Azerbaijan,Black Tea,False,Import,60422917.0,13764.0
+Azerbaijan,Green Tea,True,Export,443470.84,91.0
+Azerbaijan,Green Tea,True,Import,1435287.66,201.0
+Azerbaijan,Black Tea,False,Export,11141765.75,1697.0
+Azerbaijan,Black Tea,False,Import,74029697.0,14187.0
+Azerbaijan,Green Tea,True,Export,374968.68,82.0
+Azerbaijan,Green Tea,True,Import,1439791.34,219.0
+Bahamas,Black Tea,False,Import,1252133.19,190.0
+Bahamas,Green Tea,True,Export,325.0,0.0
+Bahamas,Green Tea,True,Import,450513.8,70.0
+Bahamas,Black Tea,False,Import,856263.0,131.0
+Bahamas,Green Tea,True,Import,336606.0,52.0
+Bahamas,Black Tea,False,Export,20.0,0.0
+Bahamas,Black Tea,False,Import,1147528.0,121.0
+Bahamas,Green Tea,True,Export,5471.0,1.0
+Bahamas,Green Tea,True,Import,652479.0,72.0
+Bahamas,Green Tea,True,Re-Export,2971.0,1.0
+Bahamas,Black Tea,False,Export,38.0,0.0
+Bahamas,Black Tea,False,Import,866166.0,131.0
+Bahamas,Black Tea,False,Re-Export,38.0,0.0
+Bahamas,Green Tea,True,Import,509389.0,69.0
+Bahrain,Black Tea,False,Export,238621.69,35.0
+Bahrain,Black Tea,False,Import,13179303.25,1634.0
+Bahrain,Green Tea,True,Export,10199.31,0.0
+Bahrain,Green Tea,True,Import,1203217.31,72.0
+Bahrain,Black Tea,False,Export,98241.95,12.0
+Bahrain,Black Tea,False,Import,14535603.5,1739.0
+Bahrain,Green Tea,True,Export,11458.2,1.0
+Bahrain,Green Tea,True,Import,1381763.75,64.0
+Bahrain,Black Tea,False,Export,265766.78,65.0
+Bahrain,Black Tea,False,Import,13575986.0,1889.0
+Bahrain,Black Tea,False,Re-Export,263528.63,65.0
+Bahrain,Green Tea,True,Export,1195.19,0.0
+Bahrain,Green Tea,True,Import,1110676.66,57.0
+Bahrain,Green Tea,True,Re-Export,1195.19,0.0
+Bahrain,Black Tea,False,Export,61854.87,27.0
+Bahrain,Black Tea,False,Import,12356469.0,751.0
+Bahrain,Black Tea,False,Re-Export,56876.14,24.0
+Bahrain,Green Tea,True,Export,2577.53,0.0
+Bahrain,Green Tea,True,Import,1302830.31,61.0
+Bahrain,Green Tea,True,Re-Export,2577.53,0.0
+Barbados,Black Tea,False,Export,36282.0,2.0
+Barbados,Black Tea,False,Import,758910.0,159.0
+Barbados,Green Tea,True,Export,1274.0,0.0
+Barbados,Green Tea,True,Import,295819.0,75.0
+Barbados,Black Tea,False,Export,36129.5,2.0
+Barbados,Black Tea,False,Import,1093334.0,155.0
+Barbados,Black Tea,False,Re-Export,36129.5,2.0
+Barbados,Green Tea,True,Export,189.0,0.0
+Barbados,Green Tea,True,Import,454468.5,91.0
+Barbados,Green Tea,True,Re-Export,189.0,0.0
+Barbados,Black Tea,False,Export,29369.5,2.0
+Barbados,Black Tea,False,Import,861606.5,119.0
+Barbados,Black Tea,False,Re-Export,29369.5,2.0
+Barbados,Green Tea,True,Export,689.5,0.0
+Barbados,Green Tea,True,Import,866565.5,249.0
+Barbados,Green Tea,True,Re-Export,689.5,0.0
+Barbados,Black Tea,False,Export,28932.5,2.0
+Barbados,Black Tea,False,Import,853632.5,123.0
+Barbados,Black Tea,False,Re-Export,28734.5,2.0
+Barbados,Green Tea,True,Export,370.5,0.0
+Barbados,Green Tea,True,Import,858340.0,194.0
+Barbados,Green Tea,True,Re-Export,370.5,0.0
+Belarus,Black Tea,False,Export,857600.0,344.0
+Belarus,Black Tea,False,Import,27400400.0,4222.0
+Belarus,Green Tea,True,Export,127900.0,149.0
+Belarus,Green Tea,True,Import,5395100.0,750.0
+Belarus,Black Tea,False,Export,1998100.0,658.0
+Belarus,Black Tea,False,Import,29915000.0,4777.0
+Belarus,Green Tea,True,Export,148000.0,72.0
+Belarus,Green Tea,True,Import,5572200.0,771.0
+Belarus,Black Tea,False,Export,3028200.0,923.0
+Belarus,Black Tea,False,Import,30929500.0,4867.0
+Belarus,Green Tea,True,Export,512200.0,158.0
+Belarus,Green Tea,True,Import,5840900.0,775.0
+Belgium,Black Tea,False,Export,6638234.13,548.0
+Belgium,Black Tea,False,Import,21107673.5,3578.0
+Belgium,Green Tea,True,Export,7955666.53,970.0
+Belgium,Green Tea,True,Import,20297475.0,2267.0
+Belgium,Black Tea,False,Export,4309576.94,313.0
+Belgium,Black Tea,False,Import,16986698.0,1886.0
+Belgium,Green Tea,True,Export,10103347.63,1356.0
+Belgium,Green Tea,True,Import,18745017.25,1818.0
+Belgium,Black Tea,False,Export,3636655.75,208.0
+Belgium,Black Tea,False,Import,18194997.5,2048.0
+Belgium,Green Tea,True,Export,10537752.13,1625.0
+Belgium,Green Tea,True,Import,20909464.25,224.0
+Belgium,Black Tea,False,Export,4298635.0,326.0
+Belgium,Black Tea,False,Import,17252324.75,1866.0
+Belgium,Green Tea,True,Export,10325902.44,1368.0
+Belgium,Green Tea,True,Import,21091064.25,2339.0
+Belize,Black Tea,False,Export,995.75,1.0
+Belize,Black Tea,False,Import,521023.18,319.0
+Belize,Black Tea,False,Re-Export,272.36,1.0
+Belize,Green Tea,True,Export,544.72,2.0
+Belize,Green Tea,True,Import,67942.39,43.0
+Belize,Green Tea,True,Re-Export,544.72,2.0
+Belize,Black Tea,False,Export,344.99,2.0
+Belize,Black Tea,False,Import,601007.63,323.0
+Belize,Black Tea,False,Re-Export,344.99,2.0
+Belize,Green Tea,True,Export,1379.97,5.0
+Belize,Green Tea,True,Import,87648.7,69.0
+Belize,Green Tea,True,Re-Export,1379.97,5.0
+Belize,Black Tea,False,Export,671.83,3.0
+Belize,Black Tea,False,Import,604801.47,345.0
+Belize,Black Tea,False,Re-Export,671.83,3.0
+Belize,Green Tea,True,Export,1379.97,6.0
+Belize,Green Tea,True,Import,131503.89,71.0
+Belize,Green Tea,True,Re-Export,1379.97,6.0
+Belize,Black Tea,False,Export,20436.64,1.0
+Belize,Black Tea,False,Import,1010479.4,251.0
+Belize,Black Tea,False,Re-Export,3812.45,0.0
+Belize,Green Tea,True,Export,363.15,0.0
+Belize,Green Tea,True,Import,138633.68,34.0
+Belize,Green Tea,True,Re-Export,363.15,0.0
+Benin,Black Tea,False,Import,191651.39,94.0
+Benin,Green Tea,True,Import,291069.23,221.0
+Benin,Black Tea,False,Import,235848.6,135.0
+Benin,Green Tea,True,Import,100372.07,65.0
+Benin,Black Tea,False,Import,211395.63,134.0
+Benin,Green Tea,True,Import,81647.51,56.0
+Benin,Black Tea,False,Import,142413.02,60.0
+Benin,Green Tea,True,Export,258.46,1.0
+Benin,Green Tea,True,Import,154453.78,574.0
+Bermuda,Black Tea,False,Import,419029.75,87.0
+Bermuda,Green Tea,True,Export,353.0,0.0
+Bermuda,Green Tea,True,Import,249908.48,37.0
+Bermuda,Black Tea,False,Export,34.53,0.0
+Bermuda,Black Tea,False,Import,354619.68,40.0
+Bermuda,Green Tea,True,Import,373463.35,46.0
+Bermuda,Black Tea,False,Import,393875.1,65.0
+Bermuda,Green Tea,True,Import,340159.1,35.0
+Bermuda,Black Tea,False,Import,420229.3,59.0
+Bermuda,Green Tea,True,Export,603.9,0.0
+Bermuda,Green Tea,True,Import,295361.19,28.0
+Bolivia,Black Tea,False,Export,9046.67,1.0
+Bolivia,Black Tea,False,Import,972718.97,669.0
+Bolivia,Green Tea,True,Export,3647.02,0.0
+Bolivia,Green Tea,True,Import,270018.69,19.0
+Bolivia,Black Tea,False,Export,445.6,0.0
+Bolivia,Black Tea,False,Import,918735.25,688.0
+Bolivia,Green Tea,True,Import,324083.2,38.0
+Bolivia,Black Tea,False,Export,2669.52,0.0
+Bolivia,Black Tea,False,Import,975276.02,681.0
+Bolivia,Green Tea,True,Import,357850.05,32.0
+Bolivia,Black Tea,False,Export,4782.2,0.0
+Bolivia,Black Tea,False,Import,779732.0,188.0
+Bolivia,Green Tea,True,Import,315258.0,
+Bosnia Herzegovina,Black Tea,False,Export,3653.31,0.0
+Bosnia Herzegovina,Black Tea,False,Import,193296.46,27.0
+Bosnia Herzegovina,Green Tea,True,Export,14876.95,1.0
+Bosnia Herzegovina,Green Tea,True,Import,379138.5,36.0
+Bosnia Herzegovina,Black Tea,False,Export,14856.03,1.0
+Bosnia Herzegovina,Black Tea,False,Import,122121.99,12.0
+Bosnia Herzegovina,Green Tea,True,Export,241648.37,9.0
+Bosnia Herzegovina,Green Tea,True,Import,399730.72,40.0
+Bosnia Herzegovina,Black Tea,False,Export,8288.73,1.0
+Bosnia Herzegovina,Black Tea,False,Import,158909.21,15.0
+Bosnia Herzegovina,Green Tea,True,Export,38885.48,1.0
+Bosnia Herzegovina,Green Tea,True,Import,464673.92,44.0
+Bosnia Herzegovina,Black Tea,False,Export,4455.02,0.0
+Bosnia Herzegovina,Black Tea,False,Import,220679.67,31.0
+Bosnia Herzegovina,Green Tea,True,Export,52093.25,1.0
+Bosnia Herzegovina,Green Tea,True,Import,462691.95,47.0
+Botswana,Black Tea,False,Export,4532.8,0.0
+Botswana,Black Tea,False,Import,7121324.0,1925.0
+Botswana,Green Tea,True,Export,537.66,0.0
+Botswana,Green Tea,True,Import,947359.98,203.0
+Botswana,Black Tea,False,Export,221.26,0.0
+Botswana,Black Tea,False,Import,7125016.0,1979.0
+Botswana,Green Tea,True,Export,151.29,0.0
+Botswana,Green Tea,True,Import,568086.78,197.0
+Botswana,Black Tea,False,Export,1301.53,0.0
+Botswana,Black Tea,False,Import,7016889.5,1896.0
+Botswana,Green Tea,True,Export,6740.19,0.0
+Botswana,Green Tea,True,Import,1704697.06,476.0
+Botswana,Black Tea,False,Export,47823.77,24.0
+Botswana,Black Tea,False,Import,6740480.75,1595.0
+Botswana,Green Tea,True,Export,1129.61,0.0
+Botswana,Green Tea,True,Import,1452773.44,367.0
+Brazil,Black Tea,False,Export,44897.0,19.0
+Brazil,Black Tea,False,Import,1629692.0,214.0
+Brazil,Green Tea,True,Export,1794009.0,287.0
+Brazil,Green Tea,True,Import,1482849.0,373.0
+Brazil,Black Tea,False,Export,51586.0,13.0
+Brazil,Black Tea,False,Import,1314823.0,205.0
+Brazil,Green Tea,True,Export,1376623.0,220.0
+Brazil,Green Tea,True,Import,1630934.0,441.0
+Brazil,Black Tea,False,Export,60334.0,6.0
+Brazil,Black Tea,False,Import,1293788.0,213.0
+Brazil,Green Tea,True,Export,1071476.0,175.0
+Brazil,Green Tea,True,Import,1759993.0,434.0
+Brazil,Black Tea,False,Export,85270.0,8.0
+Brazil,Black Tea,False,Import,1537113.0,189.0
+Brazil,Green Tea,True,Export,1424843.0,204.0
+Brazil,Green Tea,True,Import,1227790.0,215.0
+Brunei Darussalam,Black Tea,False,Export,2203.72,0.0
+Brunei Darussalam,Black Tea,False,Import,943575.38,142.0
+Brunei Darussalam,Green Tea,True,Export,4927.43,6.0
+Brunei Darussalam,Green Tea,True,Import,1809836.83,402.0
+Brunei Darussalam,Black Tea,False,Export,4035.01,0.0
+Brunei Darussalam,Black Tea,False,Import,1166701.66,161.0
+Brunei Darussalam,Green Tea,True,Export,9100.63,0.0
+Brunei Darussalam,Green Tea,True,Import,649021.09,80.0
+Brunei Darussalam,Black Tea,False,Export,2389.64,0.0
+Brunei Darussalam,Black Tea,False,Import,1022022.61,123.0
+Brunei Darussalam,Green Tea,True,Export,20637.41,1.0
+Brunei Darussalam,Green Tea,True,Import,794482.91,100.0
+Brunei Darussalam,Black Tea,False,Export,908.11,0.0
+Brunei Darussalam,Black Tea,False,Import,1221156.11,111.0
+Brunei Darussalam,Green Tea,True,Export,14546.32,2.0
+Brunei Darussalam,Green Tea,True,Import,738412.03,125.0
+Bulgaria,Black Tea,False,Export,125463.75,7.0
+Bulgaria,Black Tea,False,Import,1677212.92,349.0
+Bulgaria,Green Tea,True,Export,2673441.2,458.0
+Bulgaria,Green Tea,True,Import,3601845.7,732.0
+Bulgaria,Black Tea,False,Export,190335.41,26.0
+Bulgaria,Black Tea,False,Import,1785336.2,346.0
+Bulgaria,Green Tea,True,Export,455420.27,24.0
+Bulgaria,Green Tea,True,Import,1212444.53,148.0
+Bulgaria,Black Tea,False,Export,149861.38,9.0
+Bulgaria,Black Tea,False,Import,2212819.72,463.0
+Bulgaria,Green Tea,True,Export,337958.31,11.0
+Bulgaria,Green Tea,True,Import,1215747.56,280.0
+Bulgaria,Black Tea,False,Export,169915.55,29.0
+Bulgaria,Black Tea,False,Import,3038961.56,711.0
+Bulgaria,Green Tea,True,Export,333879.95,11.0
+Bulgaria,Green Tea,True,Import,1145861.09,111.0
+Burkina Faso,Black Tea,False,Export,496.82,0.0
+Burkina Faso,Black Tea,False,Import,770512.2,274.0
+Burkina Faso,Green Tea,True,Import,1024814.47,1362.0
+Burkina Faso,Black Tea,False,Export,5782.33,18.0
+Burkina Faso,Black Tea,False,Import,804217.59,880.0
+Burkina Faso,Green Tea,True,Export,281.45,0.0
+Burkina Faso,Green Tea,True,Import,628612.03,992.0
+Burkina Faso,Black Tea,False,Export,3287.0,15.0
+Burkina Faso,Black Tea,False,Import,1816689.13,2253.0
+Burkina Faso,Green Tea,True,Export,3381.23,1.0
+Burkina Faso,Green Tea,True,Import,1256429.53,2813.0
+Burkina Faso,Black Tea,False,Export,208.84,0.0
+Burkina Faso,Black Tea,False,Import,1264824.63,2113.0
+Burkina Faso,Black Tea,False,Re-Export,208.84,0.0
+Burkina Faso,Green Tea,True,Export,54320.55,81.0
+Burkina Faso,Green Tea,True,Import,1557326.59,4151.0
+Burundi,Black Tea,False,Export,22043163.42,10083.0
+Burundi,Black Tea,False,Import,8755.11,6.0
+Burundi,Black Tea,False,Re-Export,359.49,1.0
+Burundi,Green Tea,True,Export,1812.17,3.0
+Burundi,Green Tea,True,Import,19711.12,20.0
+Burundi,Black Tea,False,Export,20987102.0,8832.0
+Burundi,Black Tea,False,Import,13948.86,4.0
+Burundi,Green Tea,True,Export,638129.94,290.0
+Burundi,Green Tea,True,Import,16162.65,14.0
+Burundi,Black Tea,False,Export,24428933.81,11626.0
+Burundi,Black Tea,False,Import,2161.64,2.0
+Burundi,Green Tea,True,Export,329.14,0.0
+Burundi,Green Tea,True,Import,22750.31,11.0
+Burundi,Black Tea,False,Export,22662744.0,9572.0
+Burundi,Black Tea,False,Import,4434.58,5.0
+Burundi,Green Tea,True,Export,1316.81,0.0
+Burundi,Green Tea,True,Import,12082.83,12.0
+Cabo Verde,Black Tea,False,Export,91.3,0.0
+Cabo Verde,Black Tea,False,Import,68254.82,7.0
+Cabo Verde,Black Tea,False,Re-Export,91.3,0.0
+Cabo Verde,Green Tea,True,Export,2970.1,0.0
+Cabo Verde,Green Tea,True,Import,82263.57,18.0
+Cabo Verde,Green Tea,True,Re-Export,2970.1,0.0
+Cabo Verde,Black Tea,False,Import,44169.29,5.0
+Cabo Verde,Green Tea,True,Import,68284.31,10.0
+Cabo Verde,Black Tea,False,Export,4.36,0.0
+Cabo Verde,Black Tea,False,Import,30551.71,3.0
+Cabo Verde,Black Tea,False,Re-Export,4.36,0.0
+Cabo Verde,Green Tea,True,Export,2296.0,0.0
+Cabo Verde,Green Tea,True,Import,61571.95,17.0
+Cabo Verde,Green Tea,True,Re-Export,2296.0,0.0
+Cabo Verde,Black Tea,False,Export,24.97,0.0
+Cabo Verde,Black Tea,False,Import,92849.18,9.0
+Cabo Verde,Black Tea,False,Re-Export,24.97,0.0
+Cabo Verde,Green Tea,True,Export,2155.15,0.0
+Cabo Verde,Green Tea,True,Import,83169.18,16.0
+Cabo Verde,Green Tea,True,Re-Export,2155.15,0.0
+Cambodia,Black Tea,False,Export,4275.75,1.0
+Cambodia,Black Tea,False,Import,347341.35,114.0
+Cambodia,Green Tea,True,Import,841689.47,148.0
+Cambodia,Black Tea,False,Export,981.48,0.0
+Cambodia,Black Tea,False,Import,603672.08,190.0
+Cambodia,Green Tea,True,Export,270.13,0.0
+Cambodia,Green Tea,True,Import,1330806.38,171.0
+Cambodia,Black Tea,False,Export,1582.05,0.0
+Cambodia,Black Tea,False,Import,497166.05,85.0
+Cambodia,Green Tea,True,Import,1498607.31,295.0
+Cambodia,Black Tea,False,Export,525.0,0.0
+Cambodia,Black Tea,False,Import,644183.44,112.0
+Cambodia,Green Tea,True,Export,5329.4,0.0
+Cambodia,Green Tea,True,Import,1543442.31,282.0
+Cameroon,Black Tea,False,Export,2209.91,1.0
+Cameroon,Black Tea,False,Import,388918.08,77.0
+Cameroon,Green Tea,True,Export,811.53,0.0
+Cameroon,Green Tea,True,Import,270900.22,126.0
+Cameroon,Black Tea,False,Export,554.19,0.0
+Cameroon,Black Tea,False,Import,719781.47,117.0
+Cameroon,Green Tea,True,Export,133.48,0.0
+Cameroon,Green Tea,True,Import,298481.27,108.0
+Cameroon,Black Tea,False,Import,695693.11,106.0
+Cameroon,Green Tea,True,Export,1460.04,2.0
+Cameroon,Green Tea,True,Import,279602.27,176.0
+Canada,Black Tea,False,Export,30299552.81,2478.0
+Canada,Black Tea,False,Import,93703962.0,14606.0
+Canada,Black Tea,False,Re-Export,4266652.31,315.0
+Canada,Green Tea,True,Export,13873279.88,766.0
+Canada,Green Tea,True,Import,43162004.0,3740.0
+Canada,Green Tea,True,Re-Export,2424847.0,208.0
+Canada,Black Tea,False,Export,28890110.38,2347.0
+Canada,Black Tea,False,Import,84426628.0,14293.0
+Canada,Black Tea,False,Re-Export,3533742.5,389.0
+Canada,Green Tea,True,Export,14956535.06,664.0
+Canada,Green Tea,True,Import,38838829.0,3346.0
+Canada,Green Tea,True,Re-Export,2630517.31,250.0
+Canada,Black Tea,False,Export,20364834.63,1363.0
+Canada,Black Tea,False,Import,96798182.0,14765.0
+Canada,Black Tea,False,Re-Export,4371228.94,351.0
+Canada,Green Tea,True,Export,10776480.94,496.0
+Canada,Green Tea,True,Import,44392287.0,3818.0
+Canada,Green Tea,True,Re-Export,2132274.69,204.0
+Canada,Black Tea,False,Export,19110756.75,1412.0
+Canada,Black Tea,False,Import,91873730.0,13261.0
+Canada,Black Tea,False,Re-Export,3117470.69,343.0
+Canada,Green Tea,True,Export,13246688.44,607.0
+Canada,Green Tea,True,Import,47506149.0,3903.0
+Canada,Green Tea,True,Re-Export,3208324.41,305.0
+Cayman Islands,Black Tea,False,Import,390038.78,42.0
+Cayman Islands,Green Tea,True,Import,610440.47,30.0
+Cayman Islands,Black Tea,False,Import,453542.68,46.0
+Cayman Islands,Green Tea,True,Import,515958.98,23.0
+Cayman Islands,Black Tea,False,Import,441559.75,43.0
+Cayman Islands,Green Tea,True,Import,362597.85,26.0
+Central African Republic,Black Tea,False,Import,130823.74,105.0
+Central African Republic,Green Tea,True,Import,88625.8,54.0
+Central African Republic,Black Tea,False,Import,26030.14,117.0
+Central African Republic,Green Tea,True,Import,14284.13,47.0
+Central African Republic,Black Tea,False,Import,297315.17,168.0
+Central African Republic,Green Tea,True,Import,117004.28,68.0
+Central African Republic,Black Tea,False,Import,190272.56,108.0
+Central African Republic,Green Tea,True,Import,60438.69,26.0
+Chile,Black Tea,False,Export,3327828.97,269.0
+Chile,Black Tea,False,Import,41288352.0,19228.0
+Chile,Green Tea,True,Export,597158.02,33.0
+Chile,Green Tea,True,Import,4254053.5,844.0
+Chile,Black Tea,False,Export,2490663.62,214.0
+Chile,Black Tea,False,Import,65666304.0,22575.0
+Chile,Green Tea,True,Export,752794.56,41.0
+Chile,Green Tea,True,Import,4051659.5,235.0
+Chile,Black Tea,False,Export,3599194.88,878.0
+Chile,Black Tea,False,Import,56851322.0,18964.0
+Chile,Green Tea,True,Export,876534.81,134.0
+Chile,Green Tea,True,Import,6808686.75,900.0
+Chile,Black Tea,False,Export,1338580.47,174.0
+Chile,Black Tea,False,Import,67787176.0,19575.0
+Chile,Green Tea,True,Export,414101.04,29.0
+Chile,Green Tea,True,Import,7115104.75,906.0
+China,Black Tea,False,Export,637033744.0,56130.0
+China,Black Tea,False,Import,166097788.0,39102.0
+China,Green Tea,True,Export,1382577728.0,310428.0
+China,Green Tea,True,Import,21123955.0,4304.0
+China,Black Tea,False,Export,671997792.0,49290.0
+China,Black Tea,False,Import,158723524.0,38453.0
+China,Green Tea,True,Export,1366062976.0,299524.0
+China,Green Tea,True,Import,21194560.0,4772.0
+China,Black Tea,False,Export,753819056.0,51255.0
+China,Black Tea,False,Import,170462928.0,42181.0
+China,Green Tea,True,Export,1545281152.0,318099.0
+China,Green Tea,True,Import,14295344.0,4586.0
+China,Black Tea,False,Export,632363712.0,54853.0
+China,Black Tea,False,Import,131157860.0,32829.0
+China,Green Tea,True,Export,1450335936.0,320403.0
+China,Green Tea,True,Import,14868775.0,8453.0
+Colombia,Black Tea,False,Export,1485271.98,169.0
+Colombia,Black Tea,False,Import,1235836.38,252.0
+Colombia,Green Tea,True,Export,684808.26,26.0
+Colombia,Green Tea,True,Import,710438.03,121.0
+Colombia,Black Tea,False,Export,1586341.9,134.0
+Colombia,Black Tea,False,Import,1275062.19,260.0
+Colombia,Green Tea,True,Export,902969.09,6.0
+Colombia,Green Tea,True,Import,815326.0,177.0
+Colombia,Black Tea,False,Export,1759825.82,147.0
+Colombia,Black Tea,False,Import,1366629.94,299.0
+Colombia,Green Tea,True,Export,879413.73,38.0
+Colombia,Green Tea,True,Import,973053.28,192.0
+Colombia,Black Tea,False,Export,1420938.68,116.0
+Colombia,Black Tea,False,Import,1057494.56,196.0
+Colombia,Green Tea,True,Export,749338.26,34.0
+Colombia,Green Tea,True,Import,897347.72,176.0
+Comoros,Black Tea,False,Import,764.66,1.0
+Comoros,Green Tea,True,Export,534.31,1.0
+Comoros,Green Tea,True,Import,6205.64,8.0
+Comoros,Black Tea,False,Import,3298.09,8.0
+Comoros,Green Tea,True,Import,5444.85,3.0
+Comoros,Black Tea,False,Import,8171.19,4.0
+Comoros,Green Tea,True,Import,7386.74,4.0
+Congo,Black Tea,False,Import,250664.51,94.0
+Congo,Green Tea,True,Import,198117.59,194.0
+Congo,Black Tea,False,Import,289902.09,102.0
+Congo,Green Tea,True,Import,141477.73,103.0
+Congo,Black Tea,False,Import,419730.92,109.0
+Congo,Green Tea,True,Import,132129.01,190.0
+Congo,Black Tea,False,Import,190762.13,75.0
+Congo,Green Tea,True,Export,574.72,0.0
+Congo,Green Tea,True,Import,109654.78,108.0
+Costa Rica,Black Tea,False,Export,19004.5,2.0
+Costa Rica,Black Tea,False,Import,1196321.81,224.0
+Costa Rica,Green Tea,True,Export,636968.96,61.0
+Costa Rica,Green Tea,True,Import,632082.59,95.0
+Costa Rica,Black Tea,False,Export,107441.14,19.0
+Costa Rica,Black Tea,False,Import,1139258.75,217.0
+Costa Rica,Green Tea,True,Export,1882454.31,180.0
+Costa Rica,Green Tea,True,Import,797622.09,158.0
+Costa Rica,Black Tea,False,Export,74669.54,7.0
+Costa Rica,Black Tea,False,Import,876834.33,134.0
+Costa Rica,Green Tea,True,Export,964774.63,73.0
+Costa Rica,Green Tea,True,Import,639215.69,111.0
+Costa Rica,Black Tea,False,Export,56210.61,5.0
+Costa Rica,Black Tea,False,Import,1001212.59,225.0
+Costa Rica,Green Tea,True,Export,821154.04,42.0
+Costa Rica,Green Tea,True,Import,476731.31,87.0
+Côte d'Ivoire,Black Tea,False,Export,463.48,0.0
+Côte d'Ivoire,Black Tea,False,Import,6051224.51,1388.0
+Côte d'Ivoire,Green Tea,True,Export,139895.93,279.0
+Côte d'Ivoire,Green Tea,True,Import,2947289.88,2424.0
+Côte d'Ivoire,Black Tea,False,Export,240303.53,16.0
+Côte d'Ivoire,Black Tea,False,Import,5609946.1,1316.0
+Côte d'Ivoire,Green Tea,True,Export,41761.45,341.0
+Côte d'Ivoire,Green Tea,True,Import,2830666.31,2247.0
+Côte d'Ivoire,Black Tea,False,Export,93048.0,2.0
+Côte d'Ivoire,Black Tea,False,Import,8689028.66,1814.0
+Côte d'Ivoire,Green Tea,True,Export,24029.54,300.0
+Côte d'Ivoire,Green Tea,True,Import,3006882.25,1830.0
+Côte d'Ivoire,Black Tea,False,Export,79363.26,2.0
+Côte d'Ivoire,Black Tea,False,Import,7992068.56,1594.0
+Côte d'Ivoire,Green Tea,True,Export,56572.92,639.0
+Côte d'Ivoire,Green Tea,True,Import,1864349.22,1879.0
+Croatia,Black Tea,False,Export,317618.0,12.0
+Croatia,Black Tea,False,Import,1161759.0,79.0
+Croatia,Green Tea,True,Export,370307.0,28.0
+Croatia,Green Tea,True,Import,1056433.0,129.0
+Croatia,Black Tea,False,Export,334690.0,12.0
+Croatia,Black Tea,False,Import,850225.0,81.0
+Croatia,Green Tea,True,Export,366035.0,25.0
+Croatia,Green Tea,True,Import,1087082.0,154.0
+Croatia,Black Tea,False,Export,421129.0,17.0
+Croatia,Black Tea,False,Import,951502.0,74.0
+Croatia,Green Tea,True,Export,447023.0,29.0
+Croatia,Green Tea,True,Import,1258589.0,133.0
+Croatia,Black Tea,False,Export,402033.0,16.0
+Croatia,Black Tea,False,Import,939768.0,73.0
+Croatia,Green Tea,True,Export,415016.0,35.0
+Croatia,Green Tea,True,Import,1312724.0,132.0
+Cuba,Black Tea,False,Import,810618.34,62.0
+Cuba,Green Tea,True,Import,243600.73,27.0
+Cuba,Black Tea,False,Import,177993.41,14.0
+Cuba,Green Tea,True,Import,33655.41,2.0
+Cuba,Black Tea,False,Import,136505.44,9.0
+Cuba,Green Tea,True,Import,89863.45,5.0
+Cuba,Black Tea,False,Import,421637.89,74.0
+Cuba,Green Tea,True,Import,193204.44,18.0
+Curaçao,Black Tea,False,Export,28659.02,5.0
+Curaçao,Black Tea,False,Import,817030.88,171.0
+Curaçao,Green Tea,True,Export,8435.7,1.0
+Curaçao,Green Tea,True,Import,222008.94,72.0
+Curaçao,Black Tea,False,Export,90335.16,11.0
+Curaçao,Black Tea,False,Import,620614.31,121.0
+Curaçao,Green Tea,True,Export,10893.85,1.0
+Curaçao,Green Tea,True,Import,232402.14,62.0
+Cyprus,Black Tea,False,Export,1460.07,0.0
+Cyprus,Black Tea,False,Import,1745000.91,209.0
+Cyprus,Black Tea,False,Re-Export,1456.7,0.0
+Cyprus,Green Tea,True,Export,6063.43,1.0
+Cyprus,Green Tea,True,Import,676128.95,91.0
+Cyprus,Green Tea,True,Re-Export,6063.43,1.0
+Cyprus,Black Tea,False,Export,369602.06,4.0
+Cyprus,Black Tea,False,Import,1419636.53,212.0
+Cyprus,Black Tea,False,Re-Export,122.22,0.0
+Cyprus,Green Tea,True,Import,586802.06,90.0
+Cyprus,Black Tea,False,Export,3277.37,0.0
+Cyprus,Black Tea,False,Import,1601910.61,169.0
+Cyprus,Black Tea,False,Re-Export,1722.07,0.0
+Cyprus,Green Tea,True,Export,2787.72,0.0
+Cyprus,Green Tea,True,Import,780910.18,98.0
+Cyprus,Black Tea,False,Export,2702.12,0.0
+Cyprus,Black Tea,False,Import,2305232.91,248.0
+Cyprus,Black Tea,False,Re-Export,521.26,0.0
+Cyprus,Green Tea,True,Import,1038848.27,217.0
+Czech Republic,Black Tea,False,Export,4562659.0,286.0
+Czech Republic,Black Tea,False,Import,18705068.0,1810.0
+Czech Republic,Green Tea,True,Export,3202651.0,211.0
+Czech Republic,Green Tea,True,Import,9129059.0,921.0
+Czech Republic,Black Tea,False,Export,4976981.0,347.0
+Czech Republic,Black Tea,False,Import,17539193.0,1625.0
+Czech Republic,Green Tea,True,Export,3548026.0,272.0
+Czech Republic,Green Tea,True,Import,8896587.0,873.0
+Czech Republic,Black Tea,False,Export,6474644.0,515.0
+Czech Republic,Black Tea,False,Import,20138187.0,1866.0
+Czech Republic,Green Tea,True,Export,4730824.0,222.0
+Czech Republic,Green Tea,True,Import,9432097.0,1111.0
+Czech Republic,Black Tea,False,Export,8061827.0,748.0
+Czech Republic,Black Tea,False,Import,22589337.0,2128.0
+Czech Republic,Green Tea,True,Export,5557190.0,365.0
+Czech Republic,Green Tea,True,Import,11755364.0,1087.0
+Democratic Republic of the Congo,Black Tea,False,Import,2219203.36,742.0
+Democratic Republic of the Congo,Green Tea,True,Import,59175.94,81.0
+Democratic Republic of the Congo,Black Tea,False,Import,1404367.47,480.0
+Democratic Republic of the Congo,Green Tea,True,Export,798.98,0.0
+Democratic Republic of the Congo,Green Tea,True,Import,36698.92,61.0
+Democratic Republic of the Congo,Black Tea,False,Export,219.28,0.0
+Democratic Republic of the Congo,Black Tea,False,Import,1743864.72,609.0
+Democratic Republic of the Congo,Green Tea,True,Export,584.17,0.0
+Democratic Republic of the Congo,Green Tea,True,Import,53547.7,124.0
+Democratic Republic of the Congo,Black Tea,False,Export,922.45,0.0
+Democratic Republic of the Congo,Black Tea,False,Import,1178980.51,462.0
+Democratic Republic of the Congo,Green Tea,True,Export,844.19,0.0
+Democratic Republic of the Congo,Green Tea,True,Import,121100.66,119.0
+Denmark,Black Tea,False,Export,5829009.31,389.0
+Denmark,Black Tea,False,Import,28094839.0,2355.0
+Denmark,Green Tea,True,Export,1052745.83,44.0
+Denmark,Green Tea,True,Import,5375515.38,806.0
+Denmark,Black Tea,False,Export,4731905.5,316.0
+Denmark,Black Tea,False,Import,24682384.0,3355.0
+Denmark,Green Tea,True,Export,1268507.47,81.0
+Denmark,Green Tea,True,Import,4387465.75,917.0
+Denmark,Black Tea,False,Export,6587668.81,367.0
+Denmark,Black Tea,False,Import,40168785.5,4172.0
+Denmark,Green Tea,True,Export,2217019.56,130.0
+Denmark,Green Tea,True,Import,6276751.5,687.0
+Denmark,Black Tea,False,Export,7064002.25,415.0
+Denmark,Black Tea,False,Import,14408209.25,1369.0
+Denmark,Green Tea,True,Export,1692495.44,139.0
+Denmark,Green Tea,True,Import,5325186.44,409.0
+Djibouti,Black Tea,False,Import,302856.62,383.0
+Djibouti,Green Tea,True,Export,198587.31,78.0
+Djibouti,Green Tea,True,Import,218218.28,95.0
+Djibouti,Black Tea,False,Export,50381.57,7.0
+Djibouti,Black Tea,False,Import,335804.1,326.0
+Djibouti,Green Tea,True,Export,230457.23,87.0
+Djibouti,Green Tea,True,Import,366134.95,221.0
+Dominica,Black Tea,False,Export,74.07,0.0
+Dominica,Black Tea,False,Import,6066.24,1.0
+Dominica,Green Tea,True,Export,10.74,0.0
+Dominica,Green Tea,True,Import,95171.74,37.0
+Dominica,Black Tea,False,Export,185.93,0.0
+Dominica,Black Tea,False,Import,11308.14,4.0
+Dominica,Green Tea,True,Import,114142.11,41.0
+Dominica,Black Tea,False,Export,727.04,0.0
+Dominica,Black Tea,False,Import,33844.41,14.0
+Dominica,Green Tea,True,Export,2268.52,1.0
+Dominica,Green Tea,True,Import,83783.25,10.0
+Dominica,Black Tea,False,Import,43366.62,11.0
+Dominica,Green Tea,True,Export,131.11,0.0
+Dominica,Green Tea,True,Import,77979.92,8.0
+Dominican Republic,Black Tea,False,Export,921.55,0.0
+Dominican Republic,Black Tea,False,Import,363739.55,71.0
+Dominican Republic,Green Tea,True,Export,68089.86,8.0
+Dominican Republic,Green Tea,True,Import,794291.55,38.0
+Dominican Republic,Black Tea,False,Export,674.26,0.0
+Dominican Republic,Black Tea,False,Import,296871.57,48.0
+Dominican Republic,Green Tea,True,Export,2588.43,1.0
+Dominican Republic,Green Tea,True,Import,1158638.0,180.0
+Dominican Republic,Black Tea,False,Export,1714.2,0.0
+Dominican Republic,Black Tea,False,Import,179673.55,41.0
+Dominican Republic,Green Tea,True,Export,39179.38,6.0
+Dominican Republic,Green Tea,True,Import,939934.2,196.0
+Dominican Republic,Black Tea,False,Export,2635.53,0.0
+Dominican Republic,Black Tea,False,Import,423720.5,86.0
+Dominican Republic,Black Tea,False,Re-Export,1905.53,0.0
+Dominican Republic,Green Tea,True,Export,73607.89,2.0
+Dominican Republic,Green Tea,True,Import,1238795.17,208.0
+Ecuador,Black Tea,False,Export,1071625.0,577.0
+Ecuador,Black Tea,False,Import,102042.52,30.0
+Ecuador,Green Tea,True,Export,67734.11,14.0
+Ecuador,Green Tea,True,Import,205632.43,49.0
+Ecuador,Black Tea,False,Export,1122480.75,603.0
+Ecuador,Black Tea,False,Import,105885.06,23.0
+Ecuador,Green Tea,True,Export,214150.2,19.0
+Ecuador,Green Tea,True,Import,205480.02,51.0
+Ecuador,Black Tea,False,Export,1119193.07,551.0
+Ecuador,Black Tea,False,Import,158634.53,20.0
+Ecuador,Green Tea,True,Export,330444.63,41.0
+Ecuador,Green Tea,True,Import,304689.22,57.0
+Ecuador,Black Tea,False,Export,964341.18,463.0
+Ecuador,Black Tea,False,Import,184040.61,13.0
+Ecuador,Green Tea,True,Export,325591.69,59.0
+Ecuador,Green Tea,True,Import,294225.99,36.0
+Egypt,Black Tea,False,Export,7647969.23,613.0
+Egypt,Black Tea,False,Import,264224357.0,92895.0
+Egypt,Green Tea,True,Export,195737.53,10.0
+Egypt,Green Tea,True,Import,5309407.13,90.0
+Egypt,Black Tea,False,Export,6858491.78,722.0
+Egypt,Black Tea,False,Import,230825498.0,84546.0
+Egypt,Green Tea,True,Export,407998.39,10.0
+Egypt,Green Tea,True,Import,4310459.31,60.0
+Egypt,Black Tea,False,Export,8004319.38,816.0
+Egypt,Black Tea,False,Import,250434226.0,88696.0
+Egypt,Green Tea,True,Export,191545.1,12.0
+Egypt,Green Tea,True,Import,5842070.5,841.0
+Egypt,Black Tea,False,Export,11708662.0,1280.0
+Egypt,Black Tea,False,Import,309583122.0,85532.0
+Egypt,Green Tea,True,Export,330412.0,34.0
+Egypt,Green Tea,True,Import,5428926.38,535.0
+El Salvador,Black Tea,False,Export,88941.55,21.0
+El Salvador,Black Tea,False,Import,136253.44,19.0
+El Salvador,Green Tea,True,Export,9604.94,1.0
+El Salvador,Green Tea,True,Import,287154.65,27.0
+El Salvador,Black Tea,False,Export,8234.49,1.0
+El Salvador,Black Tea,False,Import,170648.64,18.0
+El Salvador,Green Tea,True,Export,1931.05,0.0
+El Salvador,Green Tea,True,Import,902857.98,73.0
+El Salvador,Black Tea,False,Export,39565.81,4.0
+El Salvador,Black Tea,False,Import,190851.27,29.0
+El Salvador,Green Tea,True,Export,9386.08,1.0
+El Salvador,Green Tea,True,Import,454011.82,41.0
+El Salvador,Black Tea,False,Export,49149.43,7.0
+El Salvador,Black Tea,False,Import,159668.73,24.0
+El Salvador,Green Tea,True,Export,6142.48,0.0
+El Salvador,Green Tea,True,Import,502370.43,39.0
+Estonia,Black Tea,False,Export,314536.31,20.0
+Estonia,Black Tea,False,Import,3602276.68,246.0
+Estonia,Green Tea,True,Export,71800.56,5.0
+Estonia,Green Tea,True,Import,1753149.78,116.0
+Estonia,Black Tea,False,Export,300594.5,14.0
+Estonia,Black Tea,False,Import,3654196.43,244.0
+Estonia,Green Tea,True,Export,59059.86,3.0
+Estonia,Green Tea,True,Import,2276491.39,188.0
+Estonia,Black Tea,False,Export,597505.29,39.0
+Estonia,Black Tea,False,Import,4457593.53,281.0
+Estonia,Green Tea,True,Export,111823.26,11.0
+Estonia,Green Tea,True,Import,1922449.56,102.0
+Estonia,Black Tea,False,Export,991710.97,151.0
+Estonia,Black Tea,False,Import,4092808.56,372.0
+Estonia,Black Tea,False,Re-Export,492579.47,119.0
+Estonia,Green Tea,True,Export,80720.26,6.0
+Estonia,Green Tea,True,Import,1905163.47,151.0
+Estonia,Green Tea,True,Re-Export,4191.58,1.0
+Ethiopia,Black Tea,False,Export,2097507.19,1226.0
+Ethiopia,Black Tea,False,Import,114075.92,7.0
+Ethiopia,Green Tea,True,Export,11983.36,6.0
+Ethiopia,Green Tea,True,Import,83808.66,47.0
+Ethiopia,Black Tea,False,Export,3200445.66,2122.0
+Ethiopia,Black Tea,False,Import,64611.28,10.0
+Ethiopia,Green Tea,True,Export,43164.76,3.0
+Ethiopia,Green Tea,True,Import,32309.28,9.0
+Ethiopia,Black Tea,False,Export,2409841.68,1287.0
+Ethiopia,Black Tea,False,Import,185345.28,38.0
+Ethiopia,Green Tea,True,Export,14972.69,2.0
+Ethiopia,Green Tea,True,Import,57596.02,16.0
+Ethiopia,Black Tea,False,Export,1744881.72,752.0
+Ethiopia,Black Tea,False,Import,69443.89,9.0
+Ethiopia,Green Tea,True,Export,4636.22,1.0
+Ethiopia,Green Tea,True,Import,21283.31,16.0
+Fiji,Black Tea,False,Export,474393.98,104.0
+Fiji,Black Tea,False,Import,3699534.0,799.0
+Fiji,Black Tea,False,Re-Export,463194.22,74.0
+Fiji,Green Tea,True,Export,12455.11,3.0
+Fiji,Green Tea,True,Import,85483.77,21.0
+Fiji,Green Tea,True,Re-Export,3586.38,2.0
+Fiji,Black Tea,False,Export,424690.55,79.0
+Fiji,Black Tea,False,Import,3252645.06,766.0
+Fiji,Black Tea,False,Re-Export,416659.86,76.0
+Fiji,Green Tea,True,Export,8309.18,1.0
+Fiji,Green Tea,True,Import,89830.11,23.0
+Fiji,Green Tea,True,Re-Export,17.98,0.0
+Fiji,Black Tea,False,Export,389457.18,65.0
+Fiji,Black Tea,False,Import,3056566.34,93.0
+Fiji,Black Tea,False,Re-Export,376398.84,57.0
+Fiji,Green Tea,True,Export,22811.86,3.0
+Fiji,Green Tea,True,Import,145207.74,36.0
+Fiji,Green Tea,True,Re-Export,21590.98,3.0
+Fiji,Black Tea,False,Export,468813.8,126.0
+Fiji,Black Tea,False,Import,4077759.72,820.0
+Fiji,Black Tea,False,Re-Export,456656.13,116.0
+Fiji,Green Tea,True,Export,43215.54,12.0
+Fiji,Green Tea,True,Import,245349.45,44.0
+Fiji,Green Tea,True,Re-Export,6607.59,1.0
+Finland,Black Tea,False,Export,311606.18,3.0
+Finland,Black Tea,False,Import,10411094.5,24.0
+Finland,Green Tea,True,Export,165250.93,3.0
+Finland,Green Tea,True,Import,4341235.75,14.0
+Finland,Black Tea,False,Export,788080.96,62.0
+Finland,Black Tea,False,Import,8680136.75,781.0
+Finland,Green Tea,True,Export,217875.02,11.0
+Finland,Green Tea,True,Import,3737000.25,162.0
+Finland,Black Tea,False,Export,1142258.68,87.0
+Finland,Black Tea,False,Import,8363185.25,723.0
+Finland,Green Tea,True,Export,262780.06,12.0
+Finland,Green Tea,True,Import,3525469.75,146.0
+Finland,Black Tea,False,Export,855612.57,63.0
+Finland,Black Tea,False,Import,10066336.38,738.0
+Finland,Green Tea,True,Export,258626.63,11.0
+Finland,Green Tea,True,Import,3786265.75,159.0
+France,Black Tea,False,Export,33840958.0,1393.0
+France,Black Tea,False,Import,84732187.0,8444.0
+France,Green Tea,True,Export,25151245.0,1687.0
+France,Green Tea,True,Import,82650600.0,8923.0
+France,Black Tea,False,Export,29069650.5,1123.0
+France,Black Tea,False,Import,80369758.0,7520.0
+France,Green Tea,True,Export,24071274.75,2284.0
+France,Green Tea,True,Import,88424376.0,10034.0
+France,Black Tea,False,Export,34856527.5,1292.0
+France,Black Tea,False,Import,84423341.0,9103.0
+France,Green Tea,True,Export,28062807.75,2464.0
+France,Green Tea,True,Import,90846838.0,9465.0
+France,Black Tea,False,Export,35013813.0,1477.0
+France,Black Tea,False,Import,80742712.0,8131.0
+France,Green Tea,True,Export,27010749.25,1874.0
+France,Green Tea,True,Import,89843172.0,10258.0
+French Polynesia,Black Tea,False,Export,14894.35,1.0
+French Polynesia,Black Tea,False,Import,384484.42,35.0
+French Polynesia,Green Tea,True,Export,427.81,0.0
+French Polynesia,Green Tea,True,Import,180940.3,7.0
+French Polynesia,Black Tea,False,Export,8203.61,0.0
+French Polynesia,Black Tea,False,Import,318667.0,27.0
+French Polynesia,Green Tea,True,Import,161262.72,6.0
+French Polynesia,Black Tea,False,Export,6945.52,0.0
+French Polynesia,Black Tea,False,Import,366913.24,60.0
+French Polynesia,Green Tea,True,Import,173387.63,13.0
+French Polynesia,Black Tea,False,Export,12486.37,0.0
+French Polynesia,Black Tea,False,Import,359538.38,20.0
+French Polynesia,Green Tea,True,Export,1504.57,0.0
+French Polynesia,Green Tea,True,Import,194793.79,7.0
+Gabon,Black Tea,False,Import,270553.21,139.0
+Gabon,Green Tea,True,Export,63.46,0.0
+Gabon,Green Tea,True,Import,123671.23,185.0
+Gabon,Black Tea,False,Import,248032.48,152.0
+Gabon,Green Tea,True,Export,83.59,0.0
+Gabon,Green Tea,True,Import,178817.04,218.0
+Gabon,Black Tea,False,Import,301505.2,178.0
+Gabon,Green Tea,True,Export,89.96,0.0
+Gabon,Green Tea,True,Import,217277.38,279.0
+Gabon,Black Tea,False,Export,2647.73,2.0
+Gabon,Black Tea,False,Import,184480.3,147.0
+Gabon,Green Tea,True,Export,1717.17,8.0
+Gabon,Green Tea,True,Import,180639.31,208.0
+Gambia,Black Tea,False,Export,3018.38,8.0
+Gambia,Black Tea,False,Import,424727.66,1181.0
+Gambia,Green Tea,True,Export,995.06,0.0
+Gambia,Green Tea,True,Import,1767702.02,4994.0
+Gambia,Black Tea,False,Import,567099.96,706.0
+Gambia,Green Tea,True,Import,1273731.69,3452.0
+Gambia,Black Tea,False,Import,907793.8,842.0
+Gambia,Green Tea,True,Import,1219442.09,2272.0
+Gambia,Black Tea,False,Import,1113458.66,855.0
+Gambia,Green Tea,True,Import,337130.03,597.0
+Georgia,Black Tea,False,Export,3374932.75,855.0
+Georgia,Black Tea,False,Import,9052694.13,2435.0
+Georgia,Black Tea,False,Re-Export,538684.27,116.0
+Georgia,Green Tea,True,Export,1027895.88,1245.0
+Georgia,Green Tea,True,Import,640547.09,60.0
+Georgia,Green Tea,True,Re-Export,4105.5,0.0
+Georgia,Black Tea,False,Export,4330597.0,996.0
+Georgia,Black Tea,False,Import,9728021.5,2857.0
+Georgia,Black Tea,False,Re-Export,3913096.5,847.0
+Georgia,Green Tea,True,Export,822732.5,1378.0
+Georgia,Green Tea,True,Import,725555.59,79.0
+Georgia,Green Tea,True,Re-Export,1505.21,0.0
+Georgia,Black Tea,False,Export,3595625.25,799.0
+Georgia,Black Tea,False,Import,8323951.19,2440.0
+Georgia,Black Tea,False,Re-Export,2914669.81,530.0
+Georgia,Green Tea,True,Export,1135657.53,1641.0
+Georgia,Green Tea,True,Import,688812.38,85.0
+Georgia,Green Tea,True,Re-Export,13303.63,4.0
+Georgia,Black Tea,False,Export,3268581.5,789.0
+Georgia,Black Tea,False,Import,9142563.38,2617.0
+Georgia,Black Tea,False,Re-Export,2342794.25,430.0
+Georgia,Green Tea,True,Export,1130431.53,1439.0
+Georgia,Green Tea,True,Import,836749.8,82.0
+Georgia,Green Tea,True,Re-Export,5396.79,1.0
+Germany,Black Tea,False,Export,152503320.0,15976.0
+Germany,Black Tea,False,Import,156909560.0,36477.0
+Germany,Green Tea,True,Export,98545308.0,6862.0
+Germany,Green Tea,True,Import,72204016.0,13822.0
+Germany,Black Tea,False,Export,138673712.0,15351.0
+Germany,Black Tea,False,Import,140566388.0,31866.0
+Germany,Green Tea,True,Export,89595200.0,6887.0
+Germany,Green Tea,True,Import,59310112.0,10051.0
+Germany,Black Tea,False,Export,148432752.0,15469.0
+Germany,Black Tea,False,Import,163255840.0,33731.0
+Germany,Green Tea,True,Export,101802848.0,6938.0
+Germany,Green Tea,True,Import,84209356.0,13840.0
+Germany,Black Tea,False,Export,148857168.0,16172.0
+Germany,Black Tea,False,Import,177988960.0,38287.0
+Germany,Green Tea,True,Export,86499348.0,6445.0
+Germany,Green Tea,True,Import,77687153.0,13602.0
+Ghana,Black Tea,False,Export,93206.02,8.0
+Ghana,Black Tea,False,Import,2524061.0,1336.0
+Ghana,Green Tea,True,Export,3592.7,1.0
+Ghana,Green Tea,True,Import,351823.77,332.0
+Ghana,Black Tea,False,Export,1689071.22,265.0
+Ghana,Black Tea,False,Import,5471433.25,2280.0
+Ghana,Black Tea,False,Re-Export,88742.56,9.0
+Ghana,Green Tea,True,Export,17996.59,17.0
+Ghana,Green Tea,True,Import,782289.59,897.0
+Ghana,Green Tea,True,Re-Export,9627.62,1.0
+Ghana,Black Tea,False,Export,683283.03,141.0
+Ghana,Black Tea,False,Import,3291713.75,1430.0
+Ghana,Black Tea,False,Re-Export,25587.64,6.0
+Ghana,Green Tea,True,Export,40050.05,56.0
+Ghana,Green Tea,True,Import,380819.25,379.0
+Ghana,Green Tea,True,Re-Export,2570.18,0.0
+Greece,Black Tea,False,Export,280281.84,72.0
+Greece,Black Tea,False,Import,5468026.16,678.0
+Greece,Green Tea,True,Export,614473.09,391.0
+Greece,Green Tea,True,Import,2957046.09,363.0
+Greece,Black Tea,False,Export,188173.36,32.0
+Greece,Black Tea,False,Import,3928979.44,565.0
+Greece,Green Tea,True,Export,449593.47,135.0
+Greece,Green Tea,True,Import,2592557.63,418.0
+Greece,Black Tea,False,Export,206543.12,44.0
+Greece,Black Tea,False,Import,3948229.72,427.0
+Greece,Green Tea,True,Export,431360.78,74.0
+Greece,Green Tea,True,Import,2986253.63,399.0
+Greece,Black Tea,False,Export,177875.71,29.0
+Greece,Black Tea,False,Import,4018757.84,586.0
+Greece,Green Tea,True,Export,446831.7,120.0
+Greece,Green Tea,True,Import,2363055.88,294.0
+Grenada,Black Tea,False,Export,4260.37,0.0
+Grenada,Black Tea,False,Import,173477.79,27.0
+Grenada,Green Tea,True,Import,99499.27,15.0
+Grenada,Black Tea,False,Export,248.52,0.0
+Grenada,Black Tea,False,Import,192933.72,33.0
+Grenada,Green Tea,True,Import,93980.01,17.0
+Grenada,Black Tea,False,Export,31.85,0.0
+Grenada,Black Tea,False,Import,153157.41,18.0
+Grenada,Green Tea,True,Export,4779.63,0.0
+Grenada,Green Tea,True,Import,42932.96,15.0
+Grenada,Black Tea,False,Export,12.22,0.0
+Grenada,Black Tea,False,Import,126439.26,29.0
+Grenada,Green Tea,True,Import,60900.37,10.0
+Guatemala,Black Tea,False,Export,19574.0,7.0
+Guatemala,Black Tea,False,Import,1355426.0,142.0
+Guatemala,Green Tea,True,Export,220217.0,155.0
+Guatemala,Green Tea,True,Import,714437.0,69.0
+Guatemala,Black Tea,False,Export,19739.0,6.0
+Guatemala,Black Tea,False,Import,1391343.0,133.0
+Guatemala,Green Tea,True,Export,205706.0,153.0
+Guatemala,Green Tea,True,Import,1101637.0,117.0
+Guatemala,Black Tea,False,Export,13517.0,2.0
+Guatemala,Black Tea,False,Import,1712330.0,142.0
+Guatemala,Green Tea,True,Export,225961.0,167.0
+Guatemala,Green Tea,True,Import,856791.0,83.0
+Guatemala,Black Tea,False,Export,33483.0,5.0
+Guatemala,Black Tea,False,Import,2108018.0,185.0
+Guatemala,Green Tea,True,Export,248776.0,156.0
+Guatemala,Green Tea,True,Import,728949.0,53.0
+Guyana,Black Tea,False,Export,176.5,0.0
+Guyana,Black Tea,False,Import,656098.25,121.0
+Guyana,Green Tea,True,Export,2203.36,3.0
+Guyana,Green Tea,True,Import,879871.24,17.0
+Honduras,Black Tea,False,Export,275.0,0.0
+Hong Kong,Black Tea,False,Export,45064009.0,4236.0
+Hungary,Black Tea,False,Export,217314.0,17.0
+Iceland,Black Tea,False,Export,2035.14,1.0
+India,Black Tea,False,Export,790662112.0,252794.0
+Indonesia,Black Tea,False,Export,77093582.0,36368.0
+Iran,Black Tea,False,Export,7052174.98,6653.0
+Ireland,Black Tea,False,Export,7508178.75,640.0
+Israel,Black Tea,False,Export,1390000.0,124.0
+Italy,Black Tea,False,Export,5325156.31,1281.0
+Jamaica,Black Tea,False,Export,2829448.88,254.0
+Japan,Black Tea,False,Export,2803443.19,85.0
+Jordan,Black Tea,False,Export,22311765.0,3126.0
+Kazakhstan,Black Tea,False,Export,11820631.0,2528.0
+Kenya,Black Tea,False,Export,1113122250.0,475745.0
+Kuwait,Black Tea,False,Export,171746.0,34.0
+Kyrgyzstan,Black Tea,False,Export,492026.0,219.0
+Lao People's Democratic Republic,Black Tea,False,Export,223598.71,30.0
+Latvia,Black Tea,False,Export,2585729.69,263.0
+Lebanon,Black Tea,False,Export,1703925.58,437.0
+Lesotho,Black Tea,False,Export,287474.02,62.0
+Lithuania,Black Tea,False,Export,2672055.0,224.0
+Luxembourg,Black Tea,False,Export,304323.73,4.0
+Macedonia,Black Tea,False,Export,26597.62,3.0
+Madagascar,Black Tea,False,Export,5415.92,0.0
+Malawi,Black Tea,False,Export,78606641.7,39197.0
+Malaysia,Black Tea,False,Export,11338513.0,1911.0
+Mali,Black Tea,False,Export,206494.06,81.0
+Malta,Black Tea,False,Export,1929.87,0.0
+Mauritius,Black Tea,False,Export,303393.02,34.0
+Mongolia,Black Tea,False,Export,9125.9,1.0
+Montenegro,Black Tea,False,Export,951.59,1.0
+Morocco,Black Tea,False,Export,20389695.63,699.0
+Mozambique,Black Tea,False,Export,4735472.11,3447.0
+Myanmar,Black Tea,False,Export,2063414.4,2069.0
+Namibia,Black Tea,False,Export,5082.91,0.0
+Nepal,Black Tea,False,Export,22414874.0,10583.0
+Netherlands,Black Tea,False,Export,47463638.0,7413.0
+New Zealand,Black Tea,False,Export,594236.22,52.0
+Niger,Black Tea,False,Export,8732.79,4.0
+Norway,Black Tea,False,Export,76196.8,8.0
+Oman,Black Tea,False,Export,3853008.88,2603.0
+Pakistan,Black Tea,False,Export,27797906.0,5045.0
+Panama,Black Tea,False,Export,38823.0,6.0
+Papua New Guinea,Black Tea,False,Export,526591.42,378.0
+Paraguay,Black Tea,False,Export,169.0,0.0
+Peru,Black Tea,False,Export,43450.63,12.0
+Philippines,Black Tea,False,Export,11395.0,5.0
+Poland,Black Tea,False,Export,193715875.0,18763.0
+Portugal,Black Tea,False,Export,407543.77,30.0
+Republic of Korea,Black Tea,False,Export,2218533.0,204.0
+Republic of Moldova,Black Tea,False,Export,1301340.0,94.0
+Romania,Black Tea,False,Export,1590153.56,132.0
+Russia,Black Tea,False,Export,87808229.63,17256.0
+Rwanda,Black Tea,False,Export,86655488.0,31155.0
+Saint Lucia,Black Tea,False,Export,4911.78,2.0
+Saint Vincent and the Grenadines,Black Tea,False,Export,26.42,0.0
+Samoa,Black Tea,False,Export,482.58,0.0
+Sao Tome and Principe,Black Tea,False,Export,13.71,0.0
+Saudi Arabia,Black Tea,False,Export,13232472.88,1178.0
+Senegal,Black Tea,False,Export,37793.13,3.0
+Serbia,Black Tea,False,Export,190587.0,18.0
+Seychelles,Black Tea,False,Export,10.62,0.0
+Singapore,Black Tea,False,Export,14815141.5,1408.0
+Slovakia,Black Tea,False,Export,202261.14,13.0
+Slovenia,Black Tea,False,Export,45079.47,3.0
+South Africa,Black Tea,False,Export,24897356.0,4985.0
+Spain,Black Tea,False,Export,5588270.25,584.0
+Sri Lanka,Black Tea,False,Export,1269796352.0,284837.0
+State of Palestine,Black Tea,False,Export,431583.38,33.0
+Swaziland,Black Tea,False,Export,204.11,0.0
+Sweden,Black Tea,False,Export,4763622.25,344.0
+Switzerland,Black Tea,False,Export,22167549.5,5352.0
+Tajikistan,Black Tea,False,Export,15296.0,39.0
+Tanzania,Black Tea,False,Export,45670718.5,31632.0
+Thailand,Black Tea,False,Export,9627726.0,2256.0
+Togo,Black Tea,False,Export,131606.98,13.0
+Trinidad and Tobago,Black Tea,False,Export,1061641.84,52.0
+Tunisia,Black Tea,False,Export,1446.68,0.0
+Türkiye,Black Tea,False,Export,14906076.0,4262.0
+Uganda,Black Tea,False,Export,76960582.0,68403.0
+Ukraine,Black Tea,False,Export,3880218.56,543.0
+United Arab Emirates,Black Tea,False,Export,275112504.0,62216.0
+United Kingdom,Black Tea,False,Export,110437364.0,17439.0
+United States of America,Black Tea,False,Export,74139690.0,9201.0
+Uruguay,Black Tea,False,Export,538.0,0.0
+Uzbekistan,Black Tea,False,Export,85661.0,33.0
+Vietnam,Black Tea,False,Export,95213743.69,67389.0
+Zambia,Black Tea,False,Export,787.47,0.0
+Zimbabwe,Black Tea,False,Export,21095118.88,14534.0
+Guyana,Black Tea,False,Export,122.78,0.0
+Hong Kong,Black Tea,False,Export,28862464.0,3409.0
+Hungary,Black Tea,False,Export,231251.0,16.0
+Iceland,Black Tea,False,Export,55.02,0.0
+India,Black Tea,False,Export,667382000.0,204968.0
+Indonesia,Black Tea,False,Export,79142324.0,37339.0
+Iran,Black Tea,False,Export,14566328.0,15465.0
+Ireland,Black Tea,False,Export,6810445.25,785.0
+Israel,Black Tea,False,Export,1114000.0,141.0
+Italy,Black Tea,False,Export,3926810.38,658.0
+Jamaica,Black Tea,False,Export,3684545.25,326.0
+Japan,Black Tea,False,Export,2635521.5,66.0
+Jordan,Black Tea,False,Export,20534033.0,
+Kazakhstan,Black Tea,False,Export,18423490.0,4099.0
+Kenya,Black Tea,False,Export,1223464796.0,575446.0
+Kuwait,Black Tea,False,Export,2167068.0,405.0
+Kyrgyzstan,Black Tea,False,Export,675151.0,341.0
+Lao People's Democratic Republic,Black Tea,False,Export,235187.0,54.0
+Latvia,Black Tea,False,Export,3035901.38,223.0
+Lebanon,Black Tea,False,Export,1244826.0,212.0
+Lesotho,Black Tea,False,Export,28805.51,5.0
+Lithuania,Black Tea,False,Export,2763913.0,212.0
+Luxembourg,Black Tea,False,Export,316269.64,4.0
+Macedonia,Black Tea,False,Export,21312.74,2.0
+Madagascar,Black Tea,False,Export,65382.45,80.0
+Malawi,Black Tea,False,Export,72877587.04,36087.0
+Malaysia,Black Tea,False,Export,13665670.0,2037.0
+Malta,Black Tea,False,Export,1210.73,0.0
+Mauritius,Black Tea,False,Export,422892.22,42.0
+Mexico,Black Tea,False,Export,23688.0,2.0
+Mongolia,Black Tea,False,Export,4227.16,2.0
+Montenegro,Black Tea,False,Export,2447.23,0.0
+Morocco,Black Tea,False,Export,15478439.71,672.0
+Mozambique,Black Tea,False,Export,4447087.36,3204.0
+Myanmar,Black Tea,False,Export,1715442.44,2503.0
+Namibia,Black Tea,False,Export,1823.71,0.0
+Nepal,Black Tea,False,Export,31563448.03,13411.0
+Netherlands,Black Tea,False,Export,57486377.0,8350.0
+New Zealand,Black Tea,False,Export,685005.86,72.0
+Niger,Black Tea,False,Export,7257.82,22.0
+Norway,Black Tea,False,Export,55319.63,5.0
+Oman,Black Tea,False,Export,3585986.63,1878.0
+Pakistan,Black Tea,False,Export,14175185.0,3069.0
+Panama,Black Tea,False,Export,22709.0,7.0
+Papua New Guinea,Black Tea,False,Export,272032.81,172.0
+Paraguay,Black Tea,False,Export,2085.0,0.0
+Peru,Black Tea,False,Export,426922.81,65.0
+Philippines,Black Tea,False,Export,85203.0,30.0
+Poland,Black Tea,False,Export,205541807.0,20315.0
+Portugal,Black Tea,False,Export,384318.12,26.0
+Republic of Korea,Black Tea,False,Export,2162791.0,307.0
+Republic of Moldova,Black Tea,False,Export,690074.0,53.0
+Romania,Black Tea,False,Export,1402718.96,127.0
+Russia,Black Tea,False,Export,88763710.75,17398.0
+Rwanda,Black Tea,False,Export,104297674.4,36914.0
+Saint Lucia,Black Tea,False,Export,1366.36,1.0
+Saint Vincent and the Grenadines,Black Tea,False,Export,5.03,0.0
+Saudi Arabia,Black Tea,False,Export,15541125.5,1824.0
+Senegal,Black Tea,False,Export,51042.59,3.0
+Serbia,Black Tea,False,Export,150241.0,15.0
+Singapore,Black Tea,False,Export,18429634.0,1674.0
+Slovakia,Black Tea,False,Export,266968.9,21.0
+Slovenia,Black Tea,False,Export,33653.85,2.0
+South Africa,Black Tea,False,Export,20629963.5,4853.0
+Spain,Black Tea,False,Export,4497047.63,377.0
+Sri Lanka,Black Tea,False,Export,1281331072.0,280677.0
+State of Palestine,Black Tea,False,Export,518409.16,51.0
+Swaziland,Black Tea,False,Export,569.58,0.0
+Sweden,Black Tea,False,Export,3760786.31,269.0
+Switzerland,Black Tea,False,Export,25604620.0,5830.0
+Tajikistan,Black Tea,False,Export,24654.0,25.0
+Tanzania,Black Tea,False,Export,32412980.63,24095.0
+Thailand,Black Tea,False,Export,6732874.25,1386.0
+Togo,Black Tea,False,Export,152344.95,16.0
+Trinidad and Tobago,Black Tea,False,Export,570796.2,138.0
+Tunisia,Black Tea,False,Export,596.47,0.0
+Türkiye,Black Tea,False,Export,16558350.0,4747.0
+Uganda,Black Tea,False,Export,78043422.0,71969.0
+Ukraine,Black Tea,False,Export,4001358.88,569.0
+United Arab Emirates,Black Tea,False,Export,286997412.0,53595.0
+United Kingdom,Black Tea,False,Export,110444449.0,17434.0
+United States of America,Black Tea,False,Export,56516289.0,7554.0
+Uruguay,Black Tea,False,Export,343.0,0.0
+Uzbekistan,Black Tea,False,Export,52603.0,27.0
+Vietnam,Black Tea,False,Export,90755524.75,66597.0
+Zambia,Black Tea,False,Export,141833.65,15.0
+Zimbabwe,Black Tea,False,Export,16278312.3,12138.0
+Guyana,Black Tea,False,Export,209.19,0.0
+Honduras,Black Tea,False,Export,5.6,0.0
+Hong Kong,Black Tea,False,Export,32639982.0,4331.0
+Hungary,Black Tea,False,Export,312281.0,19.0
+Iceland,Black Tea,False,Export,3886.91,1.0
+India,Black Tea,False,Export,659933168.0,192030.0
+Indonesia,Black Tea,False,Export,77470448.0,37416.0
+Iran,Black Tea,False,Export,26138801.0,26205.0
+Ireland,Black Tea,False,Export,7173284.5,1059.0
+Israel,Black Tea,False,Export,796000.0,144.0
+Italy,Black Tea,False,Export,4573396.5,476.0
+Jamaica,Black Tea,False,Export,3460088.88,333.0
+Japan,Black Tea,False,Export,3756121.88,118.0
+Jordan,Black Tea,False,Export,32469989.0,9417.0
+Kazakhstan,Black Tea,False,Export,19751623.5,3806.0
+Kenya,Black Tea,False,Export,1191106832.0,555812.0
+Kuwait,Black Tea,False,Export,1782007.0,592.0
+Kyrgyzstan,Black Tea,False,Export,253015.0,71.0
+Lao People's Democratic Republic,Black Tea,False,Export,1764324.88,835.0
+Latvia,Black Tea,False,Export,3423298.63,252.0
+Lebanon,Black Tea,False,Export,440772.0,75.0
+Lesotho,Black Tea,False,Export,118707.58,1.0
+Lithuania,Black Tea,False,Export,2863518.0,208.0
+Luxembourg,Black Tea,False,Export,298140.07,4.0
+Macao,Black Tea,False,Export,800601.63,190.0
+Macedonia,Black Tea,False,Export,36370.72,6.0
+Madagascar,Black Tea,False,Export,21418.97,20.0
+Malawi,Black Tea,False,Export,71961292.25,36061.0
+Malaysia,Black Tea,False,Export,14920621.0,2557.0
+Maldives,Black Tea,False,Export,30.99,0.0
+Malta,Black Tea,False,Export,404.5,0.0
+Mauritius,Black Tea,False,Export,761512.52,64.0
+Mongolia,Black Tea,False,Export,6117.82,0.0
+Morocco,Black Tea,False,Export,18714449.2,709.0
+Mozambique,Black Tea,False,Export,6076170.3,3500.0
+Myanmar,Black Tea,False,Export,1721233.06,2654.0
+Namibia,Black Tea,False,Export,1322.72,0.0
+Nepal,Black Tea,False,Export,21951064.59,9326.0
+Netherlands,Black Tea,False,Export,58619232.0,9276.0
+New Zealand,Black Tea,False,Export,5035531.25,301.0
+Niger,Black Tea,False,Export,20251.28,35.0
+Norway,Black Tea,False,Export,116058.9,7.0
+Oman,Black Tea,False,Export,8708416.0,4537.0
+Pakistan,Black Tea,False,Export,21063763.0,5325.0
+Papua New Guinea,Black Tea,False,Export,476070.16,231.0
+Paraguay,Black Tea,False,Export,1302.0,0.0
+Peru,Black Tea,False,Export,3311400.69,371.0
+Philippines,Black Tea,False,Export,60176.0,21.0
+Poland,Black Tea,False,Export,200576652.0,17729.0
+Portugal,Black Tea,False,Export,535731.7,45.0
+Republic of Korea,Black Tea,False,Export,10612025.0,269.0
+Republic of Moldova,Black Tea,False,Export,499895.0,37.0
+Romania,Black Tea,False,Export,720090.88,54.0
+Russia,Black Tea,False,Export,95856764.94,18138.0
+Rwanda,Black Tea,False,Export,100245998.9,37937.0
+Saudi Arabia,Black Tea,False,Export,12777368.0,1651.0
+Senegal,Black Tea,False,Export,14980.85,2.0
+Serbia,Black Tea,False,Export,152009.0,16.0
+Singapore,Black Tea,False,Export,15158814.0,964.0
+Slovakia,Black Tea,False,Export,446120.17,40.0
+Slovenia,Black Tea,False,Export,49199.42,3.0
+South Africa,Black Tea,False,Export,21260553.5,4081.0
+Spain,Black Tea,False,Export,6763004.5,470.0
+Sri Lanka,Black Tea,False,Export,1335619776.0,278399.0
+State of Palestine,Black Tea,False,Export,318765.0,31.0
+Swaziland,Black Tea,False,Export,129.56,0.0
+Sweden,Black Tea,False,Export,3972451.88,296.0
+Switzerland,Black Tea,False,Export,26532428.75,6240.0
+Tanzania,Black Tea,False,Export,32871316.5,24237.0
+Thailand,Black Tea,False,Export,9844953.0,2000.0
+Togo,Black Tea,False,Export,148283.78,11.0
+Trinidad and Tobago,Black Tea,False,Export,658686.51,50.0
+Tunisia,Black Tea,False,Export,968.66,0.0
+Türkiye,Black Tea,False,Export,19649601.0,5627.0
+Uganda,Black Tea,False,Export,83614624.0,76179.0
+Ukraine,Black Tea,False,Export,4349187.44,590.0
+United Arab Emirates,Black Tea,False,Export,306192860.0,55085.0
+United Kingdom,Black Tea,False,Export,103876137.0,2272.0
+United States of America,Black Tea,False,Export,58760394.0,7571.0
+Uruguay,Black Tea,False,Export,1012.0,0.0
+Uzbekistan,Black Tea,False,Export,187356.5,39.0
+Vietnam,Black Tea,False,Export,86484223.63,60752.0
+Zambia,Black Tea,False,Export,9855.36,4.0
+Zimbabwe,Black Tea,False,Export,16060161.98,11569.0
+Hong Kong,Black Tea,False,Export,29887417.0,2479.0
+Hungary,Black Tea,False,Export,286056.0,22.0
+Iceland,Black Tea,False,Export,321.6,0.0
+India,Black Tea,False,Export,730057400.0,226758.0
+Indonesia,Black Tea,False,Export,79838718.0,39948.0
+Iran,Black Tea,False,Export,41448647.0,33885.0
+Ireland,Black Tea,False,Export,13339516.56,1752.0
+Israel,Black Tea,False,Export,1439000.0,148.0
+Italy,Black Tea,False,Export,4471060.13,309.0
+Jamaica,Black Tea,False,Export,3782268.13,375.0
+Japan,Black Tea,False,Export,2741232.53,115.0
+Jordan,Black Tea,False,Export,28144298.0,3592.0
+Kazakhstan,Black Tea,False,Export,25517685.13,4283.0
+Kenya,Black Tea,False,Export,1384331800.0,551784.0
+Kuwait,Black Tea,False,Export,1113703.47,266.0
+Kyrgyzstan,Black Tea,False,Export,387942.0,492.0
+Lao People's Democratic Republic,Black Tea,False,Export,1987078.97,935.0
+Latvia,Black Tea,False,Export,3222453.03,216.0
+Lebanon,Black Tea,False,Export,693618.0,107.0
+Lesotho,Black Tea,False,Export,113683.22,20.0
+Lithuania,Black Tea,False,Export,2379389.0,151.0
+Luxembourg,Black Tea,False,Export,357482.44,5.0
+Macao,Black Tea,False,Export,1053740.56,265.0
+Macedonia,Black Tea,False,Export,50916.38,13.0
+Madagascar,Black Tea,False,Export,30.88,0.0
+Malawi,Black Tea,False,Export,76228243.38,49369.0
+Malaysia,Black Tea,False,Export,4648108.13,1498.0
+Maldives,Black Tea,False,Export,2.8,0.0
+Mauritius,Black Tea,False,Export,348955.53,34.0
+Mongolia,Black Tea,False,Export,7442.9,1.0
+Morocco,Black Tea,False,Export,21082540.09,724.0
+Mozambique,Black Tea,False,Export,5408841.78,2929.0
+Myanmar,Black Tea,False,Export,1011690.81,1604.0
+Namibia,Black Tea,False,Export,548.87,0.0
+Nepal,Black Tea,False,Export,30901225.77,17222.0
+Netherlands,Black Tea,False,Export,45475568.0,7290.0
+New Zealand,Black Tea,False,Export,1989015.34,141.0
+Niger,Black Tea,False,Export,13990.95,26.0
+Norway,Black Tea,False,Export,44520.57,4.0
+Oman,Black Tea,False,Export,4319682.63,948.0
+Pakistan,Black Tea,False,Export,19667707.0,4490.0
+Paraguay,Black Tea,False,Export,1092.0,0.0
+Peru,Black Tea,False,Export,10774576.72,1147.0
+Philippines,Black Tea,False,Export,21948.0,7.0
+Poland,Black Tea,False,Export,195589456.0,18323.0
+Portugal,Black Tea,False,Export,356829.73,35.0
+Republic of Korea,Black Tea,False,Export,8019585.0,287.0
+Republic of Moldova,Black Tea,False,Export,148038.0,9.0
+Romania,Black Tea,False,Export,317657.45,31.0
+Rwanda,Black Tea,False,Export,101240513.7,33388.0
+Saint Vincent and the Grenadines,Black Tea,False,Export,30.19,0.0
+Samoa,Black Tea,False,Export,5640.65,1.0
+Saudi Arabia,Black Tea,False,Export,10218993.25,1393.0
+Senegal,Black Tea,False,Export,2040.61,0.0
+Serbia,Black Tea,False,Export,162304.0,13.0
+Singapore,Black Tea,False,Export,15829650.25,825.0
+Slovakia,Black Tea,False,Export,368396.42,20.0
+Slovenia,Black Tea,False,Export,50279.06,3.0
+South Africa,Black Tea,False,Export,23798164.0,4939.0
+Spain,Black Tea,False,Export,6185208.25,237.0
+Sri Lanka,Black Tea,False,Export,1252264128.0,242892.0
+State of Palestine,Black Tea,False,Export,338375.56,28.0
+Swaziland,Black Tea,False,Export,210.52,0.0
+Sweden,Black Tea,False,Export,7105518.41,489.0
+Switzerland,Black Tea,False,Export,23755977.75,6028.0
+Tajikistan,Black Tea,False,Export,57645.0,70.0
+Tanzania,Black Tea,False,Export,29947931.5,20736.0
+Thailand,Black Tea,False,Export,11453470.0,1190.0
+Togo,Black Tea,False,Export,258624.7,1057.0
+Trinidad and Tobago,Black Tea,False,Export,2850.69,0.0
+Tunisia,Black Tea,False,Export,505.56,0.0
+Türkiye,Black Tea,False,Export,22486380.0,6413.0
+Uganda,Black Tea,False,Export,87736596.0,75550.0
+Ukraine,Black Tea,False,Export,3002702.81,341.0
+United Arab Emirates,Black Tea,False,Export,404571064.0,71149.0
+United Kingdom,Black Tea,False,Export,98186912.0,15529.0
+United States of America,Black Tea,False,Export,62732812.0,7314.0
+Uruguay,Black Tea,False,Export,68.0,0.0
+Uzbekistan,Black Tea,False,Export,291202.0,115.0
+Vietnam,Black Tea,False,Export,84422521.25,58709.0
+Zambia,Black Tea,False,Export,83363.24,106.0
+Zimbabwe,Black Tea,False,Export,18249718.19,12633.0
+Honduras,Black Tea,False,Import,218998.2,36.0
+Hong Kong,Black Tea,False,Import,134077760.0,13949.0
+Hungary,Black Tea,False,Import,5721548.0,486.0
+Iceland,Black Tea,False,Import,1209667.09,95.0
+India,Black Tea,False,Import,52420578.31,20091.0
+Indonesia,Black Tea,False,Import,22591969.0,11747.0
+Iran,Black Tea,False,Import,414232200.0,83888.0
+Ireland,Black Tea,False,Import,48575972.0,11458.0
+Israel,Black Tea,False,Import,6422000.0,1045.0
+Italy,Black Tea,False,Import,55107630.0,4849.0
+Jamaica,Black Tea,False,Import,312275.56,50.0
+Japan,Black Tea,False,Import,152705732.0,27472.0
+Jordan,Black Tea,False,Import,45208062.0,9124.0
+Kazakhstan,Black Tea,False,Import,102644644.0,29152.0
+Kenya,Black Tea,False,Import,11471719.19,8732.0
+Kuwait,Black Tea,False,Import,63289254.0,6536.0
+Kyrgyzstan,Black Tea,False,Import,9379150.0,3901.0
+Lao People's Democratic Republic,Black Tea,False,Import,10346.31,5.0
+Latvia,Black Tea,False,Import,7232560.0,689.0
+Lebanon,Black Tea,False,Import,22482070.63,3542.0
+Lesotho,Black Tea,False,Import,2106287.98,516.0
+Liberia,Black Tea,False,Import,500987.54,211.0
+Libya,Black Tea,False,Import,48564448.0,13176.0
+Lithuania,Black Tea,False,Import,8554756.0,689.0
+Luxembourg,Black Tea,False,Import,1781462.78,91.0
+Macao,Black Tea,False,Import,6502927.5,1335.0
+Macedonia,Black Tea,False,Import,1595104.13,566.0
+Madagascar,Black Tea,False,Import,82966.8,14.0
+Malawi,Black Tea,False,Import,272884.42,51.0
+Malaysia,Black Tea,False,Import,57475087.0,24106.0
+Maldives,Black Tea,False,Import,1792793.0,361.0
+Mali,Black Tea,False,Import,4393091.13,1785.0
+Malta,Black Tea,False,Import,1644569.47,338.0
+Mauritania,Black Tea,False,Import,153429.89,241.0
+Mauritius,Black Tea,False,Import,1105681.53,391.0
+Mexico,Black Tea,False,Import,5038934.0,1109.0
+Mongolia,Black Tea,False,Import,2432717.94,351.0
+Montenegro,Black Tea,False,Import,218528.08,17.0
+Montserrat,Black Tea,False,Import,17204.28,3.0
+Morocco,Black Tea,False,Import,5777297.13,892.0
+Mozambique,Black Tea,False,Import,3906271.66,703.0
+Myanmar,Black Tea,False,Import,1116106.72,572.0
+Namibia,Black Tea,False,Import,4610316.25,1126.0
+Nepal,Black Tea,False,Import,755288.63,271.0
+Netherlands,Black Tea,False,Import,84533202.0,13020.0
+New Zealand,Black Tea,False,Import,23496978.0,2295.0
+Nicaragua,Black Tea,False,Import,69894.23,15.0
+Niger,Black Tea,False,Import,1025632.22,396.0
+Nigeria,Black Tea,False,Import,14648621.5,7604.0
+Norway,Black Tea,False,Import,12410636.13,774.0
+Oman,Black Tea,False,Import,29140109.0,5712.0
+Pakistan,Black Tea,False,Import,481027215.3,199522.0
+Panama,Black Tea,False,Import,1815775.0,346.0
+Papua New Guinea,Black Tea,False,Import,483066.72,119.0
+Paraguay,Black Tea,False,Import,741323.0,203.0
+Peru,Black Tea,False,Import,1631204.41,1017.0
+Philippines,Black Tea,False,Import,4929555.0,1458.0
+Poland,Black Tea,False,Import,105779432.0,33006.0
+Portugal,Black Tea,False,Import,3958374.95,419.0
+Qatar,Black Tea,False,Import,23996751.5,4298.0
+Republic of Korea,Black Tea,False,Import,19517844.0,1492.0
+Republic of Moldova,Black Tea,False,Import,6478472.0,801.0
+Romania,Black Tea,False,Import,2245885.87,268.0
+Russia,Black Tea,False,Import,382798148.0,136967.0
+Rwanda,Black Tea,False,Import,251405.3,144.0
+Saint Lucia,Black Tea,False,Import,336484.73,46.0
+Saint Vincent and the Grenadines,Black Tea,False,Import,100519.52,21.0
+Samoa,Black Tea,False,Import,42537.95,16.0
+Sao Tome and Principe,Black Tea,False,Import,11253.69,1.0
+Saudi Arabia,Black Tea,False,Import,228385024.0,42569.0
+Senegal,Black Tea,False,Import,448119.77,131.0
+Serbia,Black Tea,False,Import,224786.0,25.0
+Seychelles,Black Tea,False,Import,496263.61,107.0
+Singapore,Black Tea,False,Import,26722633.0,4346.0
+Slovakia,Black Tea,False,Import,1759387.0,282.0
+Slovenia,Black Tea,False,Import,933245.8,42.0
+South Africa,Black Tea,False,Import,37937459.13,21101.0
+Spain,Black Tea,False,Import,20455238.0,5706.0
+Sri Lanka,Black Tea,False,Import,10137793.57,4323.0
+State of Palestine,Black Tea,False,Import,6578671.88,1086.0
+Suriname,Black Tea,False,Import,760332.69,153.0
+Swaziland,Black Tea,False,Import,2545571.75,579.0
+Sweden,Black Tea,False,Import,28529081.75,2761.0
+Switzerland,Black Tea,False,Import,26603939.0,1017.0
+Tajikistan,Black Tea,False,Import,4045473.0,2806.0
+Tanzania,Black Tea,False,Import,402789.05,86.0
+Thailand,Black Tea,False,Import,13250777.5,9285.0
+Timor-Leste,Black Tea,False,Import,359877.25,58.0
+Togo,Black Tea,False,Import,698422.47,366.0
+Trinidad and Tobago,Black Tea,False,Import,2239542.56,373.0
+Tunisia,Black Tea,False,Import,9307153.01,5147.0
+Türkiye,Black Tea,False,Import,40181482.0,19336.0
+Uganda,Black Tea,False,Import,411202.58,76.0
+Ukraine,Black Tea,False,Import,47668629.0,13433.0
+United Arab Emirates,Black Tea,False,Import,195931120.0,70394.0
+United Kingdom,Black Tea,False,Import,327309280.0,6270.0
+United States of America,Black Tea,False,Import,320375504.0,100308.0
+Uruguay,Black Tea,False,Import,1494197.31,330.0
+Uzbekistan,Black Tea,False,Import,15070876.0,7519.0
+Vietnam,Black Tea,False,Import,12555652.5,3271.0
+Yemen,Black Tea,False,Import,13227619.25,18026.0
+Zambia,Black Tea,False,Import,3095827.88,473.0
+Zimbabwe,Black Tea,False,Import,859050.55,161.0
+Guyana,Black Tea,False,Import,1011949.66,196.0
+Honduras,Black Tea,False,Import,173335.9,29.0
+Hong Kong,Black Tea,False,Import,151520324.0,11979.0
+Hungary,Black Tea,False,Import,5235173.0,418.0
+Iceland,Black Tea,False,Import,952428.45,67.0
+India,Black Tea,False,Import,64370878.78,31712.0
+Indonesia,Black Tea,False,Import,18388203.0,11215.0
+Iran,Black Tea,False,Import,328735488.0,64690.0
+Ireland,Black Tea,False,Import,44821544.0,10711.0
+Israel,Black Tea,False,Import,7724000.0,1308.0
+Italy,Black Tea,False,Import,57984239.0,5335.0
+Jamaica,Black Tea,False,Import,359646.91,54.0
+Japan,Black Tea,False,Import,131931656.0,23559.0
+Jordan,Black Tea,False,Import,57782962.0,17781.0
+Kazakhstan,Black Tea,False,Import,97230257.0,27905.0
+Kenya,Black Tea,False,Import,14755138.63,10097.0
+Kiribati,Black Tea,False,Import,238897.21,66.0
+Kuwait,Black Tea,False,Import,56049807.0,5752.0
+Kyrgyzstan,Black Tea,False,Import,8579149.0,8719.0
+Lao People's Democratic Republic,Black Tea,False,Import,47704.48,37.0
+Latvia,Black Tea,False,Import,7676198.75,659.0
+Lebanon,Black Tea,False,Import,18769362.0,2969.0
+Lesotho,Black Tea,False,Import,2108038.88,416.0
+Liberia,Black Tea,False,Import,526848.37,236.0
+Lithuania,Black Tea,False,Import,7788116.0,623.0
+Luxembourg,Black Tea,False,Import,1890224.03,86.0
+Macao,Black Tea,False,Import,5639244.5,776.0
+Macedonia,Black Tea,False,Import,1445110.56,463.0
+Madagascar,Black Tea,False,Import,57107.43,13.0
+Malawi,Black Tea,False,Import,180633.91,46.0
+Malaysia,Black Tea,False,Import,50522798.0,22121.0
+Maldives,Black Tea,False,Import,1460539.17,49.0
+Malta,Black Tea,False,Import,2183332.75,459.0
+Mauritania,Black Tea,False,Import,223629.44,326.0
+Mauritius,Black Tea,False,Import,1199377.33,426.0
+Mexico,Black Tea,False,Import,2413155.0,363.0
+Mongolia,Black Tea,False,Import,2044645.38,345.0
+Montenegro,Black Tea,False,Import,104920.75,10.0
+Montserrat,Black Tea,False,Import,16410.18,1.0
+Morocco,Black Tea,False,Import,5671700.75,896.0
+Mozambique,Black Tea,False,Import,2924867.73,518.0
+Myanmar,Black Tea,False,Import,1193941.06,482.0
+Namibia,Black Tea,False,Import,3706058.75,995.0
+Nepal,Black Tea,False,Import,748644.55,217.0
+Netherlands,Black Tea,False,Import,91690480.0,14789.0
+New Zealand,Black Tea,False,Import,28263506.0,3553.0
+Nicaragua,Black Tea,False,Import,70101.95,13.0
+Niger,Black Tea,False,Import,1791859.88,619.0
+Nigeria,Black Tea,False,Import,30999514.5,14530.0
+Norway,Black Tea,False,Import,12655069.38,880.0
+Oman,Black Tea,False,Import,31048541.0,7884.0
+Pakistan,Black Tea,False,Import,572691660.4,246613.0
+Panama,Black Tea,False,Import,2289216.0,399.0
+Papua New Guinea,Black Tea,False,Import,404024.7,156.0
+Paraguay,Black Tea,False,Import,624455.0,95.0
+Peru,Black Tea,False,Import,2185066.75,1427.0
+Philippines,Black Tea,False,Import,4549607.0,1111.0
+Poland,Black Tea,False,Import,111964272.0,36295.0
+Portugal,Black Tea,False,Import,3344715.27,340.0
+Qatar,Black Tea,False,Import,21389827.5,3805.0
+Republic of Korea,Black Tea,False,Import,20772583.0,1362.0
+Republic of Moldova,Black Tea,False,Import,5792336.0,770.0
+Romania,Black Tea,False,Import,1936521.59,207.0
+Russia,Black Tea,False,Import,372775164.0,138274.0
+Rwanda,Black Tea,False,Import,386323.56,302.0
+Saint Lucia,Black Tea,False,Import,317106.55,73.0
+Saint Vincent and the Grenadines,Black Tea,False,Import,89084.19,13.0
+Sao Tome and Principe,Black Tea,False,Import,24068.24,1.0
+Saudi Arabia,Black Tea,False,Import,227038024.0,39168.0
+Senegal,Black Tea,False,Import,451972.19,269.0
+Serbia,Black Tea,False,Import,319369.0,38.0
+Seychelles,Black Tea,False,Import,509868.97,124.0
+Singapore,Black Tea,False,Import,28134048.0,4293.0
+Slovakia,Black Tea,False,Import,1898758.06,277.0
+Slovenia,Black Tea,False,Import,438702.34,32.0
+South Africa,Black Tea,False,Import,37782651.0,22745.0
+Spain,Black Tea,False,Import,21094607.0,3528.0
+Sri Lanka,Black Tea,False,Import,9156595.22,4275.0
+State of Palestine,Black Tea,False,Import,7873531.13,1343.0
+Suriname,Black Tea,False,Import,917821.45,162.0
+Swaziland,Black Tea,False,Import,2652375.41,586.0
+Sweden,Black Tea,False,Import,26563172.0,2676.0
+Switzerland,Black Tea,False,Import,27821890.0,6622.0
+Tajikistan,Black Tea,False,Import,4682804.0,3428.0
+Tanzania,Black Tea,False,Import,421373.48,113.0
+Thailand,Black Tea,False,Import,8712214.88,6403.0
+Timor-Leste,Black Tea,False,Import,163173.88,41.0
+Togo,Black Tea,False,Import,280745.69,122.0
+Trinidad and Tobago,Black Tea,False,Import,1386362.77,242.0
+Tunisia,Black Tea,False,Import,9284850.97,4279.0
+Türkiye,Black Tea,False,Import,43201950.0,21455.0
+Uganda,Black Tea,False,Import,318947.0,59.0
+Ukraine,Black Tea,False,Import,50487366.0,14530.0
+United Arab Emirates,Black Tea,False,Import,179231494.0,6970.0
+United Kingdom,Black Tea,False,Import,321175076.0,125060.0
+United States of America,Black Tea,False,Import,299218880.0,89539.0
+Uruguay,Black Tea,False,Import,1353331.5,371.0
+Uzbekistan,Black Tea,False,Import,13791098.0,7501.0
+Vietnam,Black Tea,False,Import,10280274.25,2484.0
+Zambia,Black Tea,False,Import,2336929.44,472.0
+Zimbabwe,Black Tea,False,Import,577971.84,155.0
+Guyana,Black Tea,False,Import,1152984.61,196.0
+Honduras,Black Tea,False,Import,342754.36,59.0
+Hong Kong,Black Tea,False,Import,161733856.0,14720.0
+Hungary,Black Tea,False,Import,5672649.0,417.0
+Iceland,Black Tea,False,Import,1061182.08,153.0
+India,Black Tea,False,Import,54611858.19,29022.0
+Indonesia,Black Tea,False,Import,15365693.0,7871.0
+Iran,Black Tea,False,Import,384687776.0,74940.0
+Ireland,Black Tea,False,Import,40096462.0,8763.0
+Israel,Black Tea,False,Import,7595000.0,1265.0
+Italy,Black Tea,False,Import,58038105.0,5159.0
+Jamaica,Black Tea,False,Import,492579.72,72.0
+Japan,Black Tea,False,Import,152842624.0,24847.0
+Jordan,Black Tea,False,Import,41330337.0,7888.0
+Kazakhstan,Black Tea,False,Import,104900734.0,30445.0
+Kenya,Black Tea,False,Import,14001298.39,8935.0
+Kiribati,Black Tea,False,Import,251343.8,36.0
+Kuwait,Black Tea,False,Import,49469951.0,4833.0
+Kyrgyzstan,Black Tea,False,Import,9420328.0,5469.0
+Lao People's Democratic Republic,Black Tea,False,Import,1276975.78,671.0
+Latvia,Black Tea,False,Import,8724331.56,711.0
+Lebanon,Black Tea,False,Import,21903112.0,3592.0
+Lesotho,Black Tea,False,Import,2215451.05,531.0
+Liberia,Black Tea,False,Import,667239.45,296.0
+Lithuania,Black Tea,False,Import,7813237.0,609.0
+Luxembourg,Black Tea,False,Import,1949410.69,101.0
+Macao,Black Tea,False,Import,9336021.75,878.0
+Macedonia,Black Tea,False,Import,1404605.06,452.0
+Madagascar,Black Tea,False,Import,79612.99,19.0
+Malawi,Black Tea,False,Import,183118.38,37.0
+Malaysia,Black Tea,False,Import,52295470.0,21977.0
+Maldives,Black Tea,False,Import,1877863.56,403.0
+Malta,Black Tea,False,Import,1793723.88,295.0
+Mauritania,Black Tea,False,Import,226238.82,318.0
+Mauritius,Black Tea,False,Import,1149059.41,426.0
+Mexico,Black Tea,False,Import,2699851.0,407.0
+Mongolia,Black Tea,False,Import,3037518.0,573.0
+Montenegro,Black Tea,False,Import,184126.0,13.0
+Montserrat,Black Tea,False,Import,9806.34,1.0
+Morocco,Black Tea,False,Import,5655480.13,868.0
+Mozambique,Black Tea,False,Import,3576706.95,492.0
+Myanmar,Black Tea,False,Import,3687421.7,669.0
+Namibia,Black Tea,False,Import,4099799.13,1210.0
+Nepal,Black Tea,False,Import,872131.85,246.0
+Netherlands,Black Tea,False,Import,89879012.0,15578.0
+New Zealand,Black Tea,False,Import,21949859.25,3004.0
+Nicaragua,Black Tea,False,Import,53648.81,6.0
+Niger,Black Tea,False,Import,1790346.56,510.0
+Nigeria,Black Tea,False,Import,20754965.0,9646.0
+Norway,Black Tea,False,Import,14386635.81,862.0
+Oman,Black Tea,False,Import,33600782.0,9035.0
+Pakistan,Black Tea,False,Import,574151438.2,248582.0
+Panama,Black Tea,False,Import,2951419.0,515.0
+Papua New Guinea,Black Tea,False,Import,549445.64,129.0
+Paraguay,Black Tea,False,Import,704276.0,153.0
+Peru,Black Tea,False,Import,3477472.34,1609.0
+Philippines,Black Tea,False,Import,4879040.0,994.0
+Poland,Black Tea,False,Import,104186180.0,33022.0
+Portugal,Black Tea,False,Import,3547271.07,339.0
+Qatar,Black Tea,False,Import,22593006.5,3934.0
+Republic of Korea,Black Tea,False,Import,24251591.0,1438.0
+Republic of Moldova,Black Tea,False,Import,5801498.0,766.0
+Romania,Black Tea,False,Import,1950396.05,176.0
+Russia,Black Tea,False,Import,389327788.0,140514.0
+Rwanda,Black Tea,False,Import,205932.29,103.0
+Saint Vincent and the Grenadines,Black Tea,False,Import,72939.17,10.0
+Samoa,Black Tea,False,Import,41616.65,27.0
+Sao Tome and Principe,Black Tea,False,Import,21281.59,1.0
+Saudi Arabia,Black Tea,False,Import,176008752.0,29034.0
+Senegal,Black Tea,False,Import,304889.86,206.0
+Serbia,Black Tea,False,Import,373939.0,50.0
+Seychelles,Black Tea,False,Import,638614.84,130.0
+Singapore,Black Tea,False,Import,25450270.0,3792.0
+Slovakia,Black Tea,False,Import,2142888.88,260.0
+Slovenia,Black Tea,False,Import,541825.63,37.0
+South Africa,Black Tea,False,Import,34946922.5,20661.0
+Spain,Black Tea,False,Import,23211517.0,3653.0
+Sri Lanka,Black Tea,False,Import,11763923.22,4534.0
+State of Palestine,Black Tea,False,Import,7059006.38,1242.0
+Suriname,Black Tea,False,Import,1096754.59,215.0
+Swaziland,Black Tea,False,Import,2818430.81,543.0
+Sweden,Black Tea,False,Import,25006160.25,2559.0
+Switzerland,Black Tea,False,Import,28948059.0,7799.0
+Tajikistan,Black Tea,False,Import,4043178.0,3283.0
+Tanzania,Black Tea,False,Import,441734.0,103.0
+Thailand,Black Tea,False,Import,8610290.13,7837.0
+Timor-Leste,Black Tea,False,Import,117770.64,42.0
+Togo,Black Tea,False,Import,358117.22,99.0
+Trinidad and Tobago,Black Tea,False,Import,1575608.75,279.0
+Tunisia,Black Tea,False,Import,10329245.91,5320.0
+Türkiye,Black Tea,False,Import,40380680.0,19581.0
+Uganda,Black Tea,False,Import,362212.04,66.0
+Ukraine,Black Tea,False,Import,45983800.0,13526.0
+United Arab Emirates,Black Tea,False,Import,168673904.0,63527.0
+United Kingdom,Black Tea,False,Import,280310776.0,104555.0
+United States of America,Black Tea,False,Import,329969680.0,98021.0
+Uruguay,Black Tea,False,Import,1677972.25,419.0
+Uzbekistan,Black Tea,False,Import,12209258.0,2853.0
+Vietnam,Black Tea,False,Import,10859156.0,2981.0
+Zambia,Black Tea,False,Import,2147610.25,998.0
+Zimbabwe,Black Tea,False,Import,972180.19,117.0
+Guyana,Black Tea,False,Import,849643.0,182.0
+Hong Kong,Black Tea,False,Import,149220624.0,12518.0
+Hungary,Black Tea,False,Import,5876808.0,502.0
+Iceland,Black Tea,False,Import,1294745.89,65.0
+India,Black Tea,False,Import,53786936.5,29317.0
+Indonesia,Black Tea,False,Import,18864745.0,7776.0
+Iran,Black Tea,False,Import,556648209.0,100451.0
+Ireland,Black Tea,False,Import,44363148.0,9067.0
+Israel,Black Tea,False,Import,7538000.0,1146.0
+Italy,Black Tea,False,Import,52985469.0,5221.0
+Jamaica,Black Tea,False,Import,836270.31,113.0
+Japan,Black Tea,False,Import,144251572.0,22683.0
+Jordan,Black Tea,False,Import,48737756.0,8938.0
+Kazakhstan,Black Tea,False,Import,85652912.0,26479.0
+Kenya,Black Tea,False,Import,6402654.43,5210.0
+Kuwait,Black Tea,False,Import,50826886.75,5429.0
+Kyrgyzstan,Black Tea,False,Import,8956409.0,6025.0
+Lao People's Democratic Republic,Black Tea,False,Import,2137010.25,1116.0
+Latvia,Black Tea,False,Import,6535418.75,583.0
+Lebanon,Black Tea,False,Import,15118111.0,2236.0
+Lesotho,Black Tea,False,Import,1934336.38,1617.0
+Liberia,Black Tea,False,Import,588833.95,259.0
+Lithuania,Black Tea,False,Import,7487238.0,592.0
+Luxembourg,Black Tea,False,Import,1761026.09,96.0
+Macao,Black Tea,False,Import,11387770.0,964.0
+Macedonia,Black Tea,False,Import,1549785.69,495.0
+Madagascar,Black Tea,False,Import,71688.66,11.0
+Malawi,Black Tea,False,Import,51703.13,23.0
+Malaysia,Black Tea,False,Import,52454839.0,27182.0
+Maldives,Black Tea,False,Import,2001339.47,375.0
+Malta,Black Tea,False,Import,2744476.38,588.0
+Mauritania,Black Tea,False,Import,285388.75,375.0
+Mauritius,Black Tea,False,Import,1453867.86,485.0
+Mexico,Black Tea,False,Import,3819919.0,494.0
+Mongolia,Black Tea,False,Import,3241259.69,473.0
+Montenegro,Black Tea,False,Import,179268.42,17.0
+Montserrat,Black Tea,False,Import,8033.81,1.0
+Morocco,Black Tea,False,Import,7069352.75,931.0
+Mozambique,Black Tea,False,Import,3102599.81,449.0
+Myanmar,Black Tea,False,Import,3135653.39,594.0
+Namibia,Black Tea,False,Import,3809669.0,1012.0
+Nepal,Black Tea,False,Import,701430.49,224.0
+Netherlands,Black Tea,False,Import,81076782.0,13114.0
+New Zealand,Black Tea,False,Import,13636118.0,1615.0
+Nicaragua,Black Tea,False,Import,69065.0,8.0
+Niger,Black Tea,False,Import,1504143.31,523.0
+Nigeria,Black Tea,False,Import,17307806.0,6602.0
+Norway,Black Tea,False,Import,13160377.13,752.0
+Oman,Black Tea,False,Import,33446299.0,7271.0
+Pakistan,Black Tea,False,Import,626673115.8,245629.0
+Panama,Black Tea,False,Import,2080414.0,327.0
+Paraguay,Black Tea,False,Import,517996.24,174.0
+Peru,Black Tea,False,Import,7049862.69,2791.0
+Philippines,Black Tea,False,Import,6630179.0,1003.0
+Poland,Black Tea,False,Import,119696316.0,35145.0
+Portugal,Black Tea,False,Import,3811099.94,367.0
+Qatar,Black Tea,False,Import,22270537.5,3876.0
+Republic of Korea,Black Tea,False,Import,25511715.0,1601.0
+Republic of Moldova,Black Tea,False,Import,5583585.0,737.0
+Romania,Black Tea,False,Import,2827617.0,275.0
+Rwanda,Black Tea,False,Import,231861.14,145.0
+Saint Vincent and the Grenadines,Black Tea,False,Import,57947.94,7.0
+Samoa,Black Tea,False,Import,92124.57,30.0
+Sao Tome and Principe,Black Tea,False,Import,20198.21,3.0
+Saudi Arabia,Black Tea,False,Import,209757560.0,35019.0
+Senegal,Black Tea,False,Import,496091.61,548.0
+Serbia,Black Tea,False,Import,444555.0,58.0
+Seychelles,Black Tea,False,Import,695668.09,128.0
+Singapore,Black Tea,False,Import,28492028.0,3859.0
+Slovakia,Black Tea,False,Import,2471793.69,291.0
+Slovenia,Black Tea,False,Import,664088.52,47.0
+South Africa,Black Tea,False,Import,34231597.25,19324.0
+Spain,Black Tea,False,Import,17373562.0,2896.0
+Sri Lanka,Black Tea,False,Import,9652456.85,3772.0
+State of Palestine,Black Tea,False,Import,7254764.88,1003.0
+Suriname,Black Tea,False,Import,1471381.89,227.0
+Swaziland,Black Tea,False,Import,2598423.56,561.0
+Sweden,Black Tea,False,Import,34348266.0,3335.0
+Switzerland,Black Tea,False,Import,26825336.0,7202.0
+Tajikistan,Black Tea,False,Import,3730318.0,2384.0
+Tanzania,Black Tea,False,Import,599042.53,203.0
+Thailand,Black Tea,False,Import,12498016.75,9464.0
+Timor-Leste,Black Tea,False,Import,162779.02,36.0
+Togo,Black Tea,False,Import,320047.84,85.0
+Trinidad and Tobago,Black Tea,False,Import,2312431.39,294.0
+Tunisia,Black Tea,False,Import,7998383.99,3694.0
+Türkiye,Black Tea,False,Import,23136518.0,10764.0
+Uganda,Black Tea,False,Import,416742.08,102.0
+Ukraine,Black Tea,False,Import,41926428.0,10616.0
+United Arab Emirates,Black Tea,False,Import,239723320.0,83204.0
+United Kingdom,Black Tea,False,Import,324980932.0,8614.0
+United States of America,Black Tea,False,Import,359745968.0,103025.0
+Uruguay,Black Tea,False,Import,1610849.94,353.0
+Uzbekistan,Black Tea,False,Import,11948261.0,5400.0
+Vietnam,Black Tea,False,Import,15649668.0,3172.0
+Zambia,Black Tea,False,Import,2506675.94,1218.0
+Zimbabwe,Black Tea,False,Import,768755.34,258.0
+Jamaica,Black Tea,False,Re-Export,22012.34,2.0
+Jordan,Black Tea,False,Re-Export,616028.3,129.0
+Kuwait,Black Tea,False,Re-Export,171746.0,34.0
+Lesotho,Black Tea,False,Re-Export,1975.6,0.0
+Luxembourg,Black Tea,False,Re-Export,55.99,0.0
+Malawi,Black Tea,False,Re-Export,76875.08,45.0
+New Zealand,Black Tea,False,Re-Export,76545.41,11.0
+Oman,Black Tea,False,Re-Export,2628018.0,2323.0
+Pakistan,Black Tea,False,Re-Export,6396106.0,31.0
+Panama,Black Tea,False,Re-Export,38823.0,6.0
+Republic of Moldova,Black Tea,False,Re-Export,1300805.0,94.0
+Rwanda,Black Tea,False,Re-Export,2212.55,3.0
+Saudi Arabia,Black Tea,False,Re-Export,1552361.31,246.0
+South Africa,Black Tea,False,Re-Export,38377.78,4.0
+Tanzania,Black Tea,False,Re-Export,113.84,0.0
+Togo,Black Tea,False,Re-Export,131606.98,13.0
+Trinidad and Tobago,Black Tea,False,Re-Export,1053545.84,51.0
+United Arab Emirates,Black Tea,False,Re-Export,75648916.0,23317.0
+United States of America,Black Tea,False,Re-Export,9781940.0,991.0
+Jamaica,Black Tea,False,Re-Export,2468.75,0.0
+Jordan,Black Tea,False,Re-Export,588379.0,
+Kuwait,Black Tea,False,Re-Export,2151644.0,401.0
+Lebanon,Black Tea,False,Re-Export,68994.0,8.0
+Lesotho,Black Tea,False,Re-Export,16072.56,2.0
+Luxembourg,Black Tea,False,Re-Export,301.54,0.0
+Malawi,Black Tea,False,Re-Export,101647.58,71.0
+Namibia,Black Tea,False,Re-Export,1301.48,0.0
+New Zealand,Black Tea,False,Re-Export,151391.16,32.0
+Oman,Black Tea,False,Re-Export,1282761.91,1336.0
+Panama,Black Tea,False,Re-Export,22709.0,7.0
+Republic of Moldova,Black Tea,False,Re-Export,690074.0,53.0
+Rwanda,Black Tea,False,Re-Export,1433.85,0.0
+Saint Vincent and the Grenadines,Black Tea,False,Re-Export,5.03,0.0
+Saudi Arabia,Black Tea,False,Re-Export,1418539.44,217.0
+Sri Lanka,Black Tea,False,Re-Export,104748808.0,22077.0
+Togo,Black Tea,False,Re-Export,152344.95,16.0
+Trinidad and Tobago,Black Tea,False,Re-Export,563733.93,136.0
+United Arab Emirates,Black Tea,False,Re-Export,32963726.0,11044.0
+United States of America,Black Tea,False,Re-Export,6568681.0,806.0
+Zambia,Black Tea,False,Re-Export,85383.87,9.0
+Jamaica,Black Tea,False,Re-Export,1747.38,0.0
+Jordan,Black Tea,False,Re-Export,622725.11,194.0
+Kenya,Black Tea,False,Re-Export,2734.76,1.0
+Kuwait,Black Tea,False,Re-Export,1770330.0,584.0
+Lao People's Democratic Republic,Black Tea,False,Re-Export,1265400.0,663.0
+Lebanon,Black Tea,False,Re-Export,108364.0,23.0
+Lesotho,Black Tea,False,Re-Export,3510.35,0.0
+Macao,Black Tea,False,Re-Export,800601.63,190.0
+Mauritius,Black Tea,False,Re-Export,650716.33,54.0
+Namibia,Black Tea,False,Re-Export,747.85,0.0
+New Zealand,Black Tea,False,Re-Export,101734.33,9.0
+Oman,Black Tea,False,Re-Export,2641981.72,2504.0
+Republic of Moldova,Black Tea,False,Re-Export,498320.0,36.0
+Rwanda,Black Tea,False,Re-Export,4612.1,2.0
+Saudi Arabia,Black Tea,False,Re-Export,1061950.09,149.0
+South Africa,Black Tea,False,Re-Export,52938.63,12.0
+Spain,Black Tea,False,Re-Export,1813.84,0.0
+Sri Lanka,Black Tea,False,Re-Export,6358.67,2.0
+Thailand,Black Tea,False,Re-Export,628.75,0.0
+Togo,Black Tea,False,Re-Export,148283.78,11.0
+Trinidad and Tobago,Black Tea,False,Re-Export,653622.41,49.0
+United Arab Emirates,Black Tea,False,Re-Export,30679766.0,9145.0
+United States of America,Black Tea,False,Re-Export,9426174.0,1209.0
+Zambia,Black Tea,False,Re-Export,8811.92,4.0
+Jamaica,Black Tea,False,Re-Export,112731.79,25.0
+Jordan,Black Tea,False,Re-Export,256886.41,70.0
+Kenya,Black Tea,False,Re-Export,1135770.16,1303.0
+Kuwait,Black Tea,False,Re-Export,1113703.47,266.0
+Lebanon,Black Tea,False,Re-Export,20075.0,10.0
+Luxembourg,Black Tea,False,Re-Export,1362.8,0.0
+Macao,Black Tea,False,Re-Export,1053740.56,265.0
+Mauritius,Black Tea,False,Re-Export,301168.85,30.0
+Namibia,Black Tea,False,Re-Export,92.64,0.0
+New Zealand,Black Tea,False,Re-Export,138678.87,17.0
+Oman,Black Tea,False,Re-Export,2123914.11,625.0
+Republic of Moldova,Black Tea,False,Re-Export,44765.0,2.0
+Rwanda,Black Tea,False,Re-Export,462.67,1.0
+Saudi Arabia,Black Tea,False,Re-Export,849437.84,138.0
+South Africa,Black Tea,False,Re-Export,549413.63,130.0
+Spain,Black Tea,False,Re-Export,711.12,0.0
+Sri Lanka,Black Tea,False,Re-Export,10.75,0.0
+Thailand,Black Tea,False,Re-Export,15368.34,0.0
+Togo,Black Tea,False,Re-Export,105997.95,13.0
+United Arab Emirates,Black Tea,False,Re-Export,62369216.0,16974.0
+United Kingdom,Black Tea,False,Re-Export,44344.79,0.0
+United States of America,Black Tea,False,Re-Export,11560101.0,1155.0
+Zambia,Black Tea,False,Re-Export,33480.12,11.0
+Hong Kong,Green Tea,True,Export,33266262.0,4438.0
+Hungary,Green Tea,True,Export,474173.0,24.0
+Iceland,Green Tea,True,Export,2266.62,0.0
+India,Green Tea,True,Export,23083563.0,5251.0
+Indonesia,Green Tea,True,Export,15253749.5,6443.0
+Iran,Green Tea,True,Export,420396.59,239.0
+Ireland,Green Tea,True,Export,2216328.83,191.0
+Israel,Green Tea,True,Export,1705000.0,69.0
+Italy,Green Tea,True,Export,2014794.28,225.0
+Jamaica,Green Tea,True,Export,273782.4,28.0
+Japan,Green Tea,True,Export,134303128.0,5108.0
+Jordan,Green Tea,True,Export,260552.16,77.0
+Kazakhstan,Green Tea,True,Export,409825.06,94.0
+Kenya,Green Tea,True,Export,396234.42,252.0
+Kuwait,Green Tea,True,Export,73835.0,9.0
+Kyrgyzstan,Green Tea,True,Export,94374.0,28.0
+Lao People's Democratic Republic,Green Tea,True,Export,1292041.31,2338.0
+Latvia,Green Tea,True,Export,911248.92,47.0
+Lebanon,Green Tea,True,Export,106565.3,67.0
+Lesotho,Green Tea,True,Export,526768.44,136.0
+Lithuania,Green Tea,True,Export,1874224.0,169.0
+Luxembourg,Green Tea,True,Export,177335.76,2.0
+Macedonia,Green Tea,True,Export,30994.78,1.0
+Madagascar,Green Tea,True,Export,6189.48,1.0
+Malawi,Green Tea,True,Export,152087.64,93.0
+Malaysia,Green Tea,True,Export,21771920.0,2734.0
+Mali,Green Tea,True,Export,142256.26,340.0
+Mauritius,Green Tea,True,Export,4838.65,0.0
+Mexico,Green Tea,True,Export,900897.0,41.0
+Mongolia,Green Tea,True,Export,14418.64,5.0
+Montenegro,Green Tea,True,Export,24311.07,10.0
+Morocco,Green Tea,True,Export,16853738.0,1142.0
+Mozambique,Green Tea,True,Export,11296.06,10.0
+Myanmar,Green Tea,True,Export,376307.38,942.0
+Namibia,Green Tea,True,Export,2570.43,1.0
+Nepal,Green Tea,True,Export,1211028.1,77.0
+Netherlands,Green Tea,True,Export,25269976.13,1827.0
+New Zealand,Green Tea,True,Export,194276.05,22.0
+Niger,Green Tea,True,Export,3639802.0,2757.0
+Nigeria,Green Tea,True,Export,94170.96,24.0
+Norway,Green Tea,True,Export,35829.12,3.0
+Oman,Green Tea,True,Export,223890.74,66.0
+Pakistan,Green Tea,True,Export,609302.28,136.0
+Panama,Green Tea,True,Export,3345.0,0.0
+Papua New Guinea,Green Tea,True,Export,976281.19,211.0
+Paraguay,Green Tea,True,Export,8403.0,1.0
+Peru,Green Tea,True,Export,89063.99,17.0
+Philippines,Green Tea,True,Export,21209.0,7.0
+Poland,Green Tea,True,Export,61493195.0,4129.0
+Portugal,Green Tea,True,Export,1612994.27,92.0
+Republic of Korea,Green Tea,True,Export,2436691.0,160.0
+Republic of Moldova,Green Tea,True,Export,13761.0,1.0
+Romania,Green Tea,True,Export,499815.61,47.0
+Russia,Green Tea,True,Export,15275142.94,2595.0
+Rwanda,Green Tea,True,Export,9943.85,2.0
+Saint Lucia,Green Tea,True,Export,192.57,0.0
+Saudi Arabia,Green Tea,True,Export,74363.46,5.0
+Senegal,Green Tea,True,Export,919293.83,1069.0
+Serbia,Green Tea,True,Export,264402.0,28.0
+Singapore,Green Tea,True,Export,12582786.88,772.0
+Slovakia,Green Tea,True,Export,166931.64,8.0
+Slovenia,Green Tea,True,Export,216380.02,12.0
+South Africa,Green Tea,True,Export,1231075.28,283.0
+Spain,Green Tea,True,Export,7000734.75,619.0
+Sri Lanka,Green Tea,True,Export,52786982.0,4749.0
+State of Palestine,Green Tea,True,Export,2395.54,0.0
+Swaziland,Green Tea,True,Export,46.65,0.0
+Sweden,Green Tea,True,Export,2075415.16,116.0
+Switzerland,Green Tea,True,Export,4982455.62,85.0
+Tajikistan,Green Tea,True,Export,4831.0,2.0
+Tanzania,Green Tea,True,Export,44641.67,23.0
+Thailand,Green Tea,True,Export,9547391.25,1148.0
+Timor-Leste,Green Tea,True,Export,8753.8,0.0
+Togo,Green Tea,True,Export,26454.47,77.0
+Trinidad and Tobago,Green Tea,True,Export,37956.44,5.0
+Tunisia,Green Tea,True,Export,4996.99,0.0
+Türkiye,Green Tea,True,Export,1204234.0,102.0
+Uganda,Green Tea,True,Export,996740.9,692.0
+Ukraine,Green Tea,True,Export,1081837.77,132.0
+United Arab Emirates,Green Tea,True,Export,20344194.38,3583.0
+United Kingdom,Green Tea,True,Export,27853773.5,2100.0
+United States of America,Green Tea,True,Export,37555173.0,7987.0
+Uruguay,Green Tea,True,Export,60.0,0.0
+Uzbekistan,Green Tea,True,Export,7946.0,5.0
+Vietnam,Green Tea,True,Export,135526190.8,67517.0
+Zambia,Green Tea,True,Export,16207.25,2.0
+Zimbabwe,Green Tea,True,Export,42.79,0.0
+Guyana,Green Tea,True,Export,2946.76,3.0
+Honduras,Green Tea,True,Export,317.0,1.0
+Hong Kong,Green Tea,True,Export,16722552.0,1557.0
+Hungary,Green Tea,True,Export,565277.0,29.0
+Iceland,Green Tea,True,Export,6315.97,0.0
+India,Green Tea,True,Export,24691986.0,5519.0
+Indonesia,Green Tea,True,Export,17181173.75,7127.0
+Iran,Green Tea,True,Export,1296992.0,738.0
+Ireland,Green Tea,True,Export,370262.25,29.0
+Israel,Green Tea,True,Export,2143000.0,88.0
+Italy,Green Tea,True,Export,1247361.38,164.0
+Jamaica,Green Tea,True,Export,281253.1,37.0
+Japan,Green Tea,True,Export,151765624.0,5274.0
+Jordan,Green Tea,True,Export,317452.18,25.0
+Kazakhstan,Green Tea,True,Export,516248.03,62.0
+Kenya,Green Tea,True,Export,295478.81,64.0
+Kuwait,Green Tea,True,Export,945875.0,123.0
+Kyrgyzstan,Green Tea,True,Export,54974.0,23.0
+Lao People's Democratic Republic,Green Tea,True,Export,1091207.94,1822.0
+Latvia,Green Tea,True,Export,973627.39,52.0
+Lebanon,Green Tea,True,Export,61065.0,16.0
+Lesotho,Green Tea,True,Export,394080.16,95.0
+Lithuania,Green Tea,True,Export,1715537.0,154.0
+Luxembourg,Green Tea,True,Export,415982.49,4.0
+Macedonia,Green Tea,True,Export,53702.07,17.0
+Madagascar,Green Tea,True,Export,4184.73,1.0
+Malawi,Green Tea,True,Export,458582.41,245.0
+Malaysia,Green Tea,True,Export,15515280.5,3848.0
+Mauritania,Green Tea,True,Export,29448.98,24.0
+Mauritius,Green Tea,True,Export,101114.16,5.0
+Mexico,Green Tea,True,Export,2152782.0,108.0
+Mongolia,Green Tea,True,Export,3821.46,1.0
+Montenegro,Green Tea,True,Export,85947.76,21.0
+Morocco,Green Tea,True,Export,12728448.88,966.0
+Mozambique,Green Tea,True,Export,1762.57,1.0
+Myanmar,Green Tea,True,Export,553825.42,899.0
+Namibia,Green Tea,True,Export,774.96,0.0
+Nepal,Green Tea,True,Export,1524615.28,88.0
+Netherlands,Green Tea,True,Export,35496476.5,2258.0
+New Zealand,Green Tea,True,Export,718948.15,33.0
+Nicaragua,Green Tea,True,Export,32791.0,2.0
+Niger,Green Tea,True,Export,2874590.13,1696.0
+Norway,Green Tea,True,Export,20732.96,2.0
+Oman,Green Tea,True,Export,244712.59,50.0
+Pakistan,Green Tea,True,Export,717549.67,100.0
+Panama,Green Tea,True,Export,31344.0,1.0
+Papua New Guinea,Green Tea,True,Export,678045.13,135.0
+Paraguay,Green Tea,True,Export,12989.0,1.0
+Peru,Green Tea,True,Export,76546.75,17.0
+Philippines,Green Tea,True,Export,104551.0,2.0
+Poland,Green Tea,True,Export,58972638.0,3948.0
+Portugal,Green Tea,True,Export,1392129.03,95.0
+Republic of Korea,Green Tea,True,Export,4671486.0,193.0
+Republic of Moldova,Green Tea,True,Export,3122.0,0.0
+Romania,Green Tea,True,Export,292510.98,21.0
+Russia,Green Tea,True,Export,16654755.94,2928.0
+Rwanda,Green Tea,True,Export,253495.07,119.0
+Sao Tome and Principe,Green Tea,True,Export,34.17,0.0
+Saudi Arabia,Green Tea,True,Export,491366.11,56.0
+Senegal,Green Tea,True,Export,1041398.62,1244.0
+Serbia,Green Tea,True,Export,296922.0,37.0
+Singapore,Green Tea,True,Export,12264074.5,537.0
+Slovakia,Green Tea,True,Export,108420.67,7.0
+Slovenia,Green Tea,True,Export,265692.85,14.0
+South Africa,Green Tea,True,Export,1231251.38,259.0
+Spain,Green Tea,True,Export,6102048.19,468.0
+Sri Lanka,Green Tea,True,Export,48177597.0,4410.0
+State of Palestine,Green Tea,True,Export,20072.9,
+Swaziland,Green Tea,True,Export,140.69,0.0
+Sweden,Green Tea,True,Export,1430679.61,81.0
+Switzerland,Green Tea,True,Export,5586622.78,80.0
+Tanzania,Green Tea,True,Export,8458.89,1.0
+Thailand,Green Tea,True,Export,17120527.88,1467.0
+Timor-Leste,Green Tea,True,Export,4482.22,0.0
+Togo,Green Tea,True,Export,7418.53,35.0
+Trinidad and Tobago,Green Tea,True,Export,389844.24,59.0
+Tunisia,Green Tea,True,Export,6388.84,0.0
+Türkiye,Green Tea,True,Export,1276369.0,173.0
+Uganda,Green Tea,True,Export,629069.0,486.0
+Ukraine,Green Tea,True,Export,1223833.48,168.0
+United Arab Emirates,Green Tea,True,Export,28660930.0,4129.0
+United Kingdom,Green Tea,True,Export,25902842.5,1653.0
+United States of America,Green Tea,True,Export,32200779.0,6707.0
+Uruguay,Green Tea,True,Export,819.0,0.0
+Uzbekistan,Green Tea,True,Export,143946.0,107.0
+Vietnam,Green Tea,True,Export,108170004.6,60014.0
+Zambia,Green Tea,True,Export,2711.74,
+Zimbabwe,Green Tea,True,Export,3794.62,0.0
+Guyana,Green Tea,True,Export,716.55,1.0
+Honduras,Green Tea,True,Export,845.0,1.0
+Hong Kong,Green Tea,True,Export,16486730.0,1253.0
+Hungary,Green Tea,True,Export,737640.0,44.0
+Iceland,Green Tea,True,Export,5532.39,0.0
+India,Green Tea,True,Export,27957104.0,5210.0
+Indonesia,Green Tea,True,Export,11714853.5,5224.0
+Iran,Green Tea,True,Export,1859747.0,1067.0
+Ireland,Green Tea,True,Export,1711911.32,237.0
+Israel,Green Tea,True,Export,2436000.0,155.0
+Italy,Green Tea,True,Export,2388966.28,229.0
+Jamaica,Green Tea,True,Export,74538.97,15.0
+Japan,Green Tea,True,Export,186035744.0,6179.0
+Jordan,Green Tea,True,Export,783964.56,56.0
+Kazakhstan,Green Tea,True,Export,539493.05,94.0
+Kenya,Green Tea,True,Export,1681002.02,740.0
+Kuwait,Green Tea,True,Export,112792.0,56.0
+Kyrgyzstan,Green Tea,True,Export,25188.0,15.0
+Lao People's Democratic Republic,Green Tea,True,Export,2003001.75,2137.0
+Latvia,Green Tea,True,Export,1071329.7,53.0
+Lebanon,Green Tea,True,Export,14691.0,2.0
+Lesotho,Green Tea,True,Export,507757.5,145.0
+Lithuania,Green Tea,True,Export,1555226.0,93.0
+Luxembourg,Green Tea,True,Export,1393987.15,9.0
+Macao,Green Tea,True,Export,6130.51,1.0
+Macedonia,Green Tea,True,Export,39439.4,5.0
+Madagascar,Green Tea,True,Export,7551.83,2.0
+Malawi,Green Tea,True,Export,197504.52,97.0
+Malaysia,Green Tea,True,Export,21041330.5,3722.0
+Mauritius,Green Tea,True,Export,9555.26,0.0
+Mexico,Green Tea,True,Export,346967.0,30.0
+Mongolia,Green Tea,True,Export,4396.13,2.0
+Montenegro,Green Tea,True,Export,965.01,0.0
+Morocco,Green Tea,True,Export,13973737.63,641.0
+Mozambique,Green Tea,True,Export,1709.17,0.0
+Myanmar,Green Tea,True,Export,872075.41,1300.0
+Namibia,Green Tea,True,Export,2449.67,0.0
+Nepal,Green Tea,True,Export,2101840.34,116.0
+Netherlands,Green Tea,True,Export,34672129.5,1941.0
+New Zealand,Green Tea,True,Export,506878.62,20.0
+Niger,Green Tea,True,Export,638385.02,1379.0
+Norway,Green Tea,True,Export,38529.45,3.0
+Oman,Green Tea,True,Export,13139.14,1.0
+Pakistan,Green Tea,True,Export,747380.41,96.0
+Papua New Guinea,Green Tea,True,Export,524991.81,96.0
+Paraguay,Green Tea,True,Export,8780.0,1.0
+Peru,Green Tea,True,Export,524788.32,64.0
+Philippines,Green Tea,True,Export,44179.0,3.0
+Poland,Green Tea,True,Export,62230748.0,4089.0
+Portugal,Green Tea,True,Export,1642381.53,86.0
+Republic of Korea,Green Tea,True,Export,6172954.0,248.0
+Republic of Moldova,Green Tea,True,Export,6114.0,0.0
+Romania,Green Tea,True,Export,310885.6,18.0
+Russia,Green Tea,True,Export,19158177.5,3015.0
+Rwanda,Green Tea,True,Export,3924043.72,930.0
+Saint Vincent and the Grenadines,Green Tea,True,Export,50.31,0.0
+Samoa,Green Tea,True,Export,289.58,2.0
+Saudi Arabia,Green Tea,True,Export,693692.77,90.0
+Senegal,Green Tea,True,Export,1339271.15,1237.0
+Serbia,Green Tea,True,Export,293157.0,35.0
+Singapore,Green Tea,True,Export,8252207.25,528.0
+Slovakia,Green Tea,True,Export,151014.66,9.0
+Slovenia,Green Tea,True,Export,297274.2,14.0
+South Africa,Green Tea,True,Export,1566117.94,375.0
+Spain,Green Tea,True,Export,6549410.63,858.0
+Sri Lanka,Green Tea,True,Export,56027327.0,4588.0
+State of Palestine,Green Tea,True,Export,9690.87,1.0
+Suriname,Green Tea,True,Export,20355.74,11.0
+Swaziland,Green Tea,True,Export,548.16,1.0
+Sweden,Green Tea,True,Export,1701030.31,86.0
+Switzerland,Green Tea,True,Export,3290692.72,54.0
+Tanzania,Green Tea,True,Export,9198.8,2.0
+Thailand,Green Tea,True,Export,15066531.25,1487.0
+Timor-Leste,Green Tea,True,Export,9982.65,0.0
+Togo,Green Tea,True,Export,9215.12,1.0
+Trinidad and Tobago,Green Tea,True,Export,10832.09,1.0
+Tunisia,Green Tea,True,Export,3429.13,0.0
+Türkiye,Green Tea,True,Export,2073200.0,194.0
+Uganda,Green Tea,True,Export,1343831.14,925.0
+Ukraine,Green Tea,True,Export,1537217.42,195.0
+United Arab Emirates,Green Tea,True,Export,31838687.5,4425.0
+United Kingdom,Green Tea,True,Export,31856350.0,417.0
+United States of America,Green Tea,True,Export,34678984.0,7681.0
+Uruguay,Green Tea,True,Export,961.0,0.0
+Uzbekistan,Green Tea,True,Export,98783.67,7.0
+Vietnam,Green Tea,True,Export,117642324.5,61432.0
+Zambia,Green Tea,True,Export,56469.8,45.0
+Zimbabwe,Green Tea,True,Export,675.81,0.0
+Guyana,Green Tea,True,Export,225.93,1.0
+Hong Kong,Green Tea,True,Export,10603187.5,888.0
+Hungary,Green Tea,True,Export,611558.0,30.0
+Iceland,Green Tea,True,Export,3987.52,0.0
+India,Green Tea,True,Export,21003337.0,4638.0
+Indonesia,Green Tea,True,Export,10151189.0,4772.0
+Iran,Green Tea,True,Export,1006657.0,573.0
+Ireland,Green Tea,True,Export,3081893.11,320.0
+Israel,Green Tea,True,Export,1603000.0,94.0
+Italy,Green Tea,True,Export,2586307.44,304.0
+Jamaica,Green Tea,True,Export,108739.6,19.0
+Japan,Green Tea,True,Export,166446656.0,6263.0
+Jordan,Green Tea,True,Export,1791019.94,237.0
+Kazakhstan,Green Tea,True,Export,1221069.27,193.0
+Kenya,Green Tea,True,Export,758259.66,297.0
+Kuwait,Green Tea,True,Export,35090.7,6.0
+Kyrgyzstan,Green Tea,True,Export,18619.0,8.0
+Lao People's Democratic Republic,Green Tea,True,Export,3243736.31,2488.0
+Latvia,Green Tea,True,Export,1204888.71,64.0
+Lebanon,Green Tea,True,Export,30229.0,5.0
+Lesotho,Green Tea,True,Export,586333.19,114.0
+Lithuania,Green Tea,True,Export,866956.0,45.0
+Luxembourg,Green Tea,True,Export,838736.1,7.0
+Macao,Green Tea,True,Export,3988.37,0.0
+Macedonia,Green Tea,True,Export,23992.1,3.0
+Madagascar,Green Tea,True,Export,2873.13,1.0
+Malawi,Green Tea,True,Export,43989.27,25.0
+Malaysia,Green Tea,True,Export,3854143.59,2749.0
+Malta,Green Tea,True,Export,50.55,0.0
+Mauritania,Green Tea,True,Export,140052.53,542.0
+Mauritius,Green Tea,True,Export,5107.99,0.0
+Mexico,Green Tea,True,Export,118354.0,13.0
+Mongolia,Green Tea,True,Export,14523.98,1.0
+Montenegro,Green Tea,True,Export,112651.03,13.0
+Morocco,Green Tea,True,Export,14527374.13,557.0
+Mozambique,Green Tea,True,Export,3031.27,2.0
+Myanmar,Green Tea,True,Export,2867578.0,8975.0
+Namibia,Green Tea,True,Export,2424.53,1.0
+Nepal,Green Tea,True,Export,1638208.27,114.0
+Netherlands,Green Tea,True,Export,28815449.5,1723.0
+New Zealand,Green Tea,True,Export,959513.04,43.0
+Niger,Green Tea,True,Export,488091.19,1688.0
+Norway,Green Tea,True,Export,19138.79,2.0
+Oman,Green Tea,True,Export,21599.48,4.0
+Pakistan,Green Tea,True,Export,787580.23,99.0
+Paraguay,Green Tea,True,Export,4897.68,0.0
+Peru,Green Tea,True,Export,3160346.6,325.0
+Philippines,Green Tea,True,Export,144360.0,15.0
+Poland,Green Tea,True,Export,57875757.0,3948.0
+Portugal,Green Tea,True,Export,1717592.91,100.0
+Republic of Korea,Green Tea,True,Export,5187021.0,198.0
+Republic of Moldova,Green Tea,True,Export,25378.0,1.0
+Romania,Green Tea,True,Export,292464.86,19.0
+Rwanda,Green Tea,True,Export,23433.04,8.0
+Saint Vincent and the Grenadines,Green Tea,True,Export,10.06,0.0
+Saudi Arabia,Green Tea,True,Export,136990.13,25.0
+Senegal,Green Tea,True,Export,2629259.92,1200.0
+Serbia,Green Tea,True,Export,388449.0,58.0
+Singapore,Green Tea,True,Export,11460353.75,551.0
+Slovakia,Green Tea,True,Export,929650.3,104.0
+Slovenia,Green Tea,True,Export,467187.41,19.0
+South Africa,Green Tea,True,Export,2003545.41,450.0
+Spain,Green Tea,True,Export,7649152.63,860.0
+Sri Lanka,Green Tea,True,Export,53344523.25,4223.0
+State of Palestine,Green Tea,True,Export,2504.3,1.0
+Swaziland,Green Tea,True,Export,61.35,0.0
+Sweden,Green Tea,True,Export,1867068.47,129.0
+Switzerland,Green Tea,True,Export,2430192.28,48.0
+Tajikistan,Green Tea,True,Export,1877.0,2.0
+Tanzania,Green Tea,True,Export,72440.27,30.0
+Thailand,Green Tea,True,Export,9113907.0,490.0
+Timor-Leste,Green Tea,True,Export,6307.79,0.0
+Togo,Green Tea,True,Export,233.74,0.0
+Trinidad and Tobago,Green Tea,True,Export,568.55,0.0
+Tunisia,Green Tea,True,Export,10635.31,1.0
+Türkiye,Green Tea,True,Export,2264516.0,169.0
+Uganda,Green Tea,True,Export,694908.5,473.0
+Ukraine,Green Tea,True,Export,1061170.91,129.0
+United Arab Emirates,Green Tea,True,Export,34844056.0,5792.0
+United Kingdom,Green Tea,True,Export,25137737.5,1466.0
+United States of America,Green Tea,True,Export,34968273.0,7739.0
+Uruguay,Green Tea,True,Export,1206.0,0.0
+Uzbekistan,Green Tea,True,Export,207926.0,150.0
+Vietnam,Green Tea,True,Export,138664786.5,82972.0
+Zambia,Green Tea,True,Export,132298.07,90.0
+Honduras,Green Tea,True,Import,100950.95,23.0
+Hong Kong,Green Tea,True,Import,52351014.0,7926.0
+Hungary,Green Tea,True,Import,3069311.0,492.0
+Iceland,Green Tea,True,Import,392190.32,25.0
+India,Green Tea,True,Import,2693132.81,861.0
+Indonesia,Green Tea,True,Import,13444742.0,4578.0
+Iran,Green Tea,True,Import,1307062.0,363.0
+Ireland,Green Tea,True,Import,3378370.63,677.0
+Israel,Green Tea,True,Import,2010000.0,319.0
+Italy,Green Tea,True,Import,22677011.75,1931.0
+Jamaica,Green Tea,True,Import,1008667.39,137.0
+Japan,Green Tea,True,Import,27072891.0,4390.0
+Jordan,Green Tea,True,Import,1132460.81,173.0
+Kazakhstan,Green Tea,True,Import,5199623.5,1512.0
+Kenya,Green Tea,True,Import,219650.92,24.0
+Kuwait,Green Tea,True,Import,1996612.0,111.0
+Kyrgyzstan,Green Tea,True,Import,1930980.0,922.0
+Lao People's Democratic Republic,Green Tea,True,Import,1163913.58,2001.0
+Latvia,Green Tea,True,Import,2441145.19,166.0
+Lebanon,Green Tea,True,Import,1260421.28,69.0
+Lesotho,Green Tea,True,Import,99224.73,78.0
+Liberia,Green Tea,True,Import,198424.31,64.0
+Libya,Green Tea,True,Import,15753354.0,5303.0
+Lithuania,Green Tea,True,Import,4065337.0,363.0
+Luxembourg,Green Tea,True,Import,1667147.22,87.0
+Macao,Green Tea,True,Import,960432.48,95.0
+Macedonia,Green Tea,True,Import,135901.59,16.0
+Madagascar,Green Tea,True,Import,37621.03,8.0
+Malawi,Green Tea,True,Import,35560.0,10.0
+Malaysia,Green Tea,True,Import,39268792.0,4647.0
+Maldives,Green Tea,True,Import,464376.52,74.0
+Mali,Green Tea,True,Import,33975972.0,18177.0
+Malta,Green Tea,True,Import,324829.65,30.0
+Mauritania,Green Tea,True,Import,20432408.19,18339.0
+Mauritius,Green Tea,True,Import,369725.63,30.0
+Mexico,Green Tea,True,Import,4906459.0,213.0
+Mongolia,Green Tea,True,Import,1445241.3,1079.0
+Montenegro,Green Tea,True,Import,178573.07,11.0
+Montserrat,Green Tea,True,Import,14205.47,1.0
+Morocco,Green Tea,True,Import,226143036.0,82461.0
+Mozambique,Green Tea,True,Import,246648.51,135.0
+Myanmar,Green Tea,True,Import,259416.48,28.0
+Namibia,Green Tea,True,Import,553126.22,206.0
+Nepal,Green Tea,True,Import,183324.53,36.0
+Netherlands,Green Tea,True,Import,40826683.5,4430.0
+New Zealand,Green Tea,True,Import,748933.38,83.0
+Nicaragua,Green Tea,True,Import,138354.32,16.0
+Niger,Green Tea,True,Import,11421924.0,13399.0
+Nigeria,Green Tea,True,Import,3398653.0,4867.0
+Norway,Green Tea,True,Import,3599042.0,143.0
+Oman,Green Tea,True,Import,2167776.13,573.0
+Pakistan,Green Tea,True,Import,14989702.97,6802.0
+Panama,Green Tea,True,Import,715288.0,88.0
+Papua New Guinea,Green Tea,True,Import,87319.17,33.0
+Paraguay,Green Tea,True,Import,413505.0,102.0
+Peru,Green Tea,True,Import,560609.84,128.0
+Philippines,Green Tea,True,Import,6754236.0,2863.0
+Poland,Green Tea,True,Import,17032942.0,4860.0
+Portugal,Green Tea,True,Import,2992138.13,297.0
+Qatar,Green Tea,True,Import,2392023.48,174.0
+Republic of Korea,Green Tea,True,Import,521177.0,18.0
+Republic of Moldova,Green Tea,True,Import,1312961.0,147.0
+Romania,Green Tea,True,Import,3017961.44,304.0
+Russia,Green Tea,True,Import,43112848.0,13382.0
+Rwanda,Green Tea,True,Import,56440.18,27.0
+Saint Lucia,Green Tea,True,Import,129620.05,30.0
+Saint Vincent and the Grenadines,Green Tea,True,Import,25430.15,4.0
+Samoa,Green Tea,True,Import,131413.13,57.0
+Sao Tome and Principe,Green Tea,True,Import,28437.45,2.0
+Saudi Arabia,Green Tea,True,Import,12912151.5,266.0
+Senegal,Green Tea,True,Import,6065605.53,6920.0
+Serbia,Green Tea,True,Import,519143.0,79.0
+Seychelles,Green Tea,True,Import,169893.42,28.0
+Singapore,Green Tea,True,Import,24015341.0,1504.0
+Slovakia,Green Tea,True,Import,1870388.63,247.0
+Slovenia,Green Tea,True,Import,1406406.38,89.0
+South Africa,Green Tea,True,Import,2238512.31,476.0
+Spain,Green Tea,True,Import,21238091.5,4173.0
+Sri Lanka,Green Tea,True,Import,8584811.47,3188.0
+State of Palestine,Green Tea,True,Import,313385.4,15.0
+Suriname,Green Tea,True,Import,457274.77,82.0
+Swaziland,Green Tea,True,Import,252221.78,79.0
+Sweden,Green Tea,True,Import,6928587.88,440.0
+Switzerland,Green Tea,True,Import,10031912.25,
+Tajikistan,Green Tea,True,Import,3046368.0,2602.0
+Tanzania,Green Tea,True,Import,36047.8,24.0
+Thailand,Green Tea,True,Import,8836275.25,5052.0
+Timor-Leste,Green Tea,True,Import,85195.98,75.0
+Togo,Green Tea,True,Import,409720.72,290.0
+Trinidad and Tobago,Green Tea,True,Import,535186.31,76.0
+Tunisia,Green Tea,True,Import,3461837.09,2927.0
+Türkiye,Green Tea,True,Import,672376.0,182.0
+Uganda,Green Tea,True,Import,123101.2,44.0
+Ukraine,Green Tea,True,Import,9665840.25,2558.0
+United Arab Emirates,Green Tea,True,Import,14660866.0,3304.0
+United Kingdom,Green Tea,True,Import,28792637.0,4032.0
+United States of America,Green Tea,True,Import,168038696.0,17689.0
+Uruguay,Green Tea,True,Import,229984.0,24.0
+Uzbekistan,Green Tea,True,Import,31367185.0,24893.0
+Vietnam,Green Tea,True,Import,18360789.5,3742.0
+Yemen,Green Tea,True,Import,2677250.76,4049.0
+Zambia,Green Tea,True,Import,121566.93,1.0
+Zimbabwe,Green Tea,True,Import,17014.69,5.0
+Guyana,Green Tea,True,Import,402605.8,86.0
+Honduras,Green Tea,True,Import,117048.01,26.0
+Hong Kong,Green Tea,True,Import,70296158.0,5846.0
+Hungary,Green Tea,True,Import,3426003.0,271.0
+Iceland,Green Tea,True,Import,364859.16,22.0
+India,Green Tea,True,Import,3075920.63,1472.0
+Indonesia,Green Tea,True,Import,7468542.0,3694.0
+Iran,Green Tea,True,Import,1076653.0,278.0
+Ireland,Green Tea,True,Import,3300192.5,762.0
+Israel,Green Tea,True,Import,1840000.0,185.0
+Italy,Green Tea,True,Import,21356544.0,1874.0
+Jamaica,Green Tea,True,Import,1044111.24,103.0
+Japan,Green Tea,True,Import,24499047.25,3917.0
+Jordan,Green Tea,True,Import,1230972.06,121.0
+Kazakhstan,Green Tea,True,Import,4386495.25,1366.0
+Kenya,Green Tea,True,Import,154208.27,70.0
+Kiribati,Green Tea,True,Import,24732.89,7.0
+Kuwait,Green Tea,True,Import,4451355.0,294.0
+Kyrgyzstan,Green Tea,True,Import,2304928.0,3031.0
+Lao People's Democratic Republic,Green Tea,True,Import,1137443.94,1898.0
+Latvia,Green Tea,True,Import,2843151.13,184.0
+Lebanon,Green Tea,True,Import,748227.0,100.0
+Lesotho,Green Tea,True,Import,113945.31,540.0
+Liberia,Green Tea,True,Import,340718.89,169.0
+Lithuania,Green Tea,True,Import,3198758.0,306.0
+Luxembourg,Green Tea,True,Import,1428238.97,61.0
+Macao,Green Tea,True,Import,2100892.56,145.0
+Macedonia,Green Tea,True,Import,225393.16,28.0
+Madagascar,Green Tea,True,Import,30595.17,5.0
+Malawi,Green Tea,True,Import,39733.49,11.0
+Malaysia,Green Tea,True,Import,29914367.0,5148.0
+Maldives,Green Tea,True,Import,206621.73,27.0
+Malta,Green Tea,True,Import,274235.55,28.0
+Mauritania,Green Tea,True,Import,19257736.0,15480.0
+Mauritius,Green Tea,True,Import,393121.18,29.0
+Mexico,Green Tea,True,Import,5527828.0,195.0
+Mongolia,Green Tea,True,Import,1725992.94,1725.0
+Montenegro,Green Tea,True,Import,103703.0,8.0
+Montserrat,Green Tea,True,Import,19151.32,1.0
+Morocco,Green Tea,True,Import,196387612.0,70640.0
+Mozambique,Green Tea,True,Import,279021.3,86.0
+Myanmar,Green Tea,True,Import,118616.28,15.0
+Namibia,Green Tea,True,Import,211352.02,107.0
+Nepal,Green Tea,True,Import,178966.5,25.0
+Netherlands,Green Tea,True,Import,43198541.5,4261.0
+New Zealand,Green Tea,True,Import,3278451.31,287.0
+Nicaragua,Green Tea,True,Import,1188872.43,111.0
+Niger,Green Tea,True,Import,8194186.75,9893.0
+Nigeria,Green Tea,True,Import,4758240.63,4971.0
+Norway,Green Tea,True,Import,3658184.91,155.0
+Oman,Green Tea,True,Import,2813354.75,388.0
+Pakistan,Green Tea,True,Import,17064121.94,7793.0
+Panama,Green Tea,True,Import,847512.0,102.0
+Papua New Guinea,Green Tea,True,Import,95726.39,45.0
+Paraguay,Green Tea,True,Import,436911.0,50.0
+Peru,Green Tea,True,Import,599279.15,155.0
+Philippines,Green Tea,True,Import,3969679.0,137.0
+Poland,Green Tea,True,Import,19304567.0,6061.0
+Portugal,Green Tea,True,Import,2372084.16,269.0
+Qatar,Green Tea,True,Import,2947848.73,164.0
+Republic of Korea,Green Tea,True,Import,447402.0,12.0
+Republic of Moldova,Green Tea,True,Import,1264511.0,152.0
+Romania,Green Tea,True,Import,2802835.56,370.0
+Russia,Green Tea,True,Import,39469855.5,13167.0
+Rwanda,Green Tea,True,Import,16280.45,8.0
+Saint Lucia,Green Tea,True,Import,91659.34,20.0
+Saint Vincent and the Grenadines,Green Tea,True,Import,29188.42,4.0
+Sao Tome and Principe,Green Tea,True,Import,13890.88,2.0
+Saudi Arabia,Green Tea,True,Import,18546463.5,3223.0
+Senegal,Green Tea,True,Import,4468181.06,5580.0
+Serbia,Green Tea,True,Import,588173.0,79.0
+Seychelles,Green Tea,True,Import,114243.79,17.0
+Singapore,Green Tea,True,Import,19219536.0,504.0
+Slovakia,Green Tea,True,Import,1488082.69,166.0
+Slovenia,Green Tea,True,Import,1116448.75,71.0
+South Africa,Green Tea,True,Import,2232217.25,562.0
+Spain,Green Tea,True,Import,25545123.5,3333.0
+Sri Lanka,Green Tea,True,Import,6368162.32,2525.0
+State of Palestine,Green Tea,True,Import,255008.57,7.0
+Suriname,Green Tea,True,Import,352163.86,129.0
+Swaziland,Green Tea,True,Import,181231.07,71.0
+Sweden,Green Tea,True,Import,7101608.31,434.0
+Switzerland,Green Tea,True,Import,11139164.25,285.0
+Tajikistan,Green Tea,True,Import,2741297.0,2605.0
+Tanzania,Green Tea,True,Import,47725.64,25.0
+Thailand,Green Tea,True,Import,17298610.5,4373.0
+Timor-Leste,Green Tea,True,Import,80987.57,54.0
+Togo,Green Tea,True,Import,258191.52,240.0
+Trinidad and Tobago,Green Tea,True,Import,700394.28,100.0
+Tunisia,Green Tea,True,Import,3791932.34,3167.0
+Türkiye,Green Tea,True,Import,1164167.0,422.0
+Uganda,Green Tea,True,Import,74459.0,26.0
+Ukraine,Green Tea,True,Import,9956963.5,2705.0
+United Arab Emirates,Green Tea,True,Import,15199375.0,3953.0
+United Kingdom,Green Tea,True,Import,28587897.0,4805.0
+United States of America,Green Tea,True,Import,174612888.0,16838.0
+Uruguay,Green Tea,True,Import,278941.19,43.0
+Uzbekistan,Green Tea,True,Import,28525149.0,23925.0
+Vietnam,Green Tea,True,Import,6509999.0,1017.0
+Zambia,Green Tea,True,Import,127291.52,5.0
+Zimbabwe,Green Tea,True,Import,9452.88,4.0
+Guyana,Green Tea,True,Import,517008.27,85.0
+Honduras,Green Tea,True,Import,200615.98,40.0
+Hong Kong,Green Tea,True,Import,100468266.0,6107.0
+Hungary,Green Tea,True,Import,4478470.0,315.0
+Iceland,Green Tea,True,Import,406454.5,21.0
+India,Green Tea,True,Import,4794494.25,2315.0
+Indonesia,Green Tea,True,Import,7653585.0,2738.0
+Iran,Green Tea,True,Import,1473001.0,438.0
+Ireland,Green Tea,True,Import,2899176.81,278.0
+Israel,Green Tea,True,Import,2392000.0,243.0
+Italy,Green Tea,True,Import,27944033.5,2251.0
+Jamaica,Green Tea,True,Import,727159.6,106.0
+Japan,Green Tea,True,Import,21132880.0,3194.0
+Jordan,Green Tea,True,Import,1520928.38,166.0
+Kazakhstan,Green Tea,True,Import,6707368.5,1853.0
+Kenya,Green Tea,True,Import,207067.93,101.0
+Kiribati,Green Tea,True,Import,45600.03,8.0
+Kuwait,Green Tea,True,Import,2533811.0,149.0
+Kyrgyzstan,Green Tea,True,Import,3606453.0,2087.0
+Lao People's Democratic Republic,Green Tea,True,Import,1036721.85,1786.0
+Latvia,Green Tea,True,Import,2567126.05,174.0
+Lebanon,Green Tea,True,Import,849944.0,77.0
+Lesotho,Green Tea,True,Import,206126.5,734.0
+Liberia,Green Tea,True,Import,264628.0,177.0
+Lithuania,Green Tea,True,Import,3451225.0,265.0
+Luxembourg,Green Tea,True,Import,1590444.25,55.0
+Macao,Green Tea,True,Import,2841428.22,129.0
+Macedonia,Green Tea,True,Import,179089.36,19.0
+Madagascar,Green Tea,True,Import,31242.15,10.0
+Malawi,Green Tea,True,Import,31122.44,12.0
+Malaysia,Green Tea,True,Import,36508071.0,5848.0
+Maldives,Green Tea,True,Import,596857.45,13.0
+Malta,Green Tea,True,Import,329842.61,25.0
+Mauritania,Green Tea,True,Import,24063503.0,18342.0
+Mauritius,Green Tea,True,Import,497330.59,31.0
+Mexico,Green Tea,True,Import,4780798.0,586.0
+Mongolia,Green Tea,True,Import,2175088.75,1618.0
+Montenegro,Green Tea,True,Import,181312.53,11.0
+Montserrat,Green Tea,True,Import,13336.57,1.0
+Morocco,Green Tea,True,Import,201825458.5,65500.0
+Mozambique,Green Tea,True,Import,195995.77,38.0
+Myanmar,Green Tea,True,Import,131457.17,19.0
+Namibia,Green Tea,True,Import,465380.39,78.0
+Nepal,Green Tea,True,Import,137303.88,19.0
+Netherlands,Green Tea,True,Import,41506789.0,4033.0
+New Zealand,Green Tea,True,Import,1951550.44,158.0
+Nicaragua,Green Tea,True,Import,635485.7,53.0
+Niger,Green Tea,True,Import,9062446.5,10324.0
+Nigeria,Green Tea,True,Import,2797897.81,3446.0
+Norway,Green Tea,True,Import,4364460.06,177.0
+Oman,Green Tea,True,Import,2497831.0,236.0
+Pakistan,Green Tea,True,Import,20578671.06,9649.0
+Panama,Green Tea,True,Import,1138595.0,153.0
+Papua New Guinea,Green Tea,True,Import,91253.46,35.0
+Paraguay,Green Tea,True,Import,381030.0,53.0
+Peru,Green Tea,True,Import,1078339.25,200.0
+Philippines,Green Tea,True,Import,6146785.0,682.0
+Poland,Green Tea,True,Import,20369436.0,5340.0
+Portugal,Green Tea,True,Import,3060432.91,299.0
+Qatar,Green Tea,True,Import,3607884.85,253.0
+Republic of Korea,Green Tea,True,Import,645330.0,23.0
+Republic of Moldova,Green Tea,True,Import,1555386.0,167.0
+Romania,Green Tea,True,Import,3033948.75,295.0
+Russia,Green Tea,True,Import,46910966.5,14468.0
+Rwanda,Green Tea,True,Import,15064.66,5.0
+Saint Vincent and the Grenadines,Green Tea,True,Import,26122.07,3.0
+Samoa,Green Tea,True,Import,288601.45,80.0
+Sao Tome and Principe,Green Tea,True,Import,17775.6,2.0
+Saudi Arabia,Green Tea,True,Import,13366991.0,1991.0
+Senegal,Green Tea,True,Import,6285769.0,6399.0
+Serbia,Green Tea,True,Import,410446.0,62.0
+Seychelles,Green Tea,True,Import,133005.84,15.0
+Singapore,Green Tea,True,Import,18568885.5,560.0
+Slovakia,Green Tea,True,Import,1579241.0,146.0
+Slovenia,Green Tea,True,Import,1172614.91,68.0
+South Africa,Green Tea,True,Import,2557187.5,838.0
+Spain,Green Tea,True,Import,28578376.0,3322.0
+Sri Lanka,Green Tea,True,Import,6507252.32,2150.0
+State of Palestine,Green Tea,True,Import,318249.92,23.0
+Suriname,Green Tea,True,Import,117911.83,32.0
+Swaziland,Green Tea,True,Import,376951.95,52.0
+Sweden,Green Tea,True,Import,7076491.13,508.0
+Switzerland,Green Tea,True,Import,11389244.5,540.0
+Tajikistan,Green Tea,True,Import,2536434.0,2318.0
+Tanzania,Green Tea,True,Import,27918.0,24.0
+Thailand,Green Tea,True,Import,14468487.0,3978.0
+Timor-Leste,Green Tea,True,Import,259607.85,75.0
+Togo,Green Tea,True,Import,312183.38,291.0
+Trinidad and Tobago,Green Tea,True,Import,894572.43,120.0
+Tunisia,Green Tea,True,Import,3462829.74,2407.0
+Türkiye,Green Tea,True,Import,1150518.0,290.0
+Uganda,Green Tea,True,Import,77134.29,22.0
+Ukraine,Green Tea,True,Import,10543910.0,2586.0
+United Arab Emirates,Green Tea,True,Import,18900261.0,4736.0
+United Kingdom,Green Tea,True,Import,27128710.0,3683.0
+United States of America,Green Tea,True,Import,201787960.0,17144.0
+Uruguay,Green Tea,True,Import,242393.78,33.0
+Uzbekistan,Green Tea,True,Import,30630676.88,100.0
+Vietnam,Green Tea,True,Import,5404204.88,742.0
+Zambia,Green Tea,True,Import,119570.82,70.0
+Zimbabwe,Green Tea,True,Import,73280.25,10.0
+Guyana,Green Tea,True,Import,534205.09,91.0
+Hong Kong,Green Tea,True,Import,80025536.0,6625.0
+Hungary,Green Tea,True,Import,3351704.0,226.0
+Iceland,Green Tea,True,Import,382745.64,17.0
+India,Green Tea,True,Import,3523051.63,1803.0
+Indonesia,Green Tea,True,Import,10896618.0,3106.0
+Iran,Green Tea,True,Import,2515593.0,756.0
+Ireland,Green Tea,True,Import,2440869.78,313.0
+Israel,Green Tea,True,Import,2754000.0,214.0
+Italy,Green Tea,True,Import,25652674.5,2038.0
+Jamaica,Green Tea,True,Import,1129337.23,126.0
+Japan,Green Tea,True,Import,21015239.0,3088.0
+Jordan,Green Tea,True,Import,1410159.91,112.0
+Kazakhstan,Green Tea,True,Import,7267374.25,1929.0
+Kenya,Green Tea,True,Import,219126.72,155.0
+Kuwait,Green Tea,True,Import,3133627.0,264.0
+Kyrgyzstan,Green Tea,True,Import,3824991.0,3816.0
+Lao People's Democratic Republic,Green Tea,True,Import,957843.79,1717.0
+Latvia,Green Tea,True,Import,2295803.95,154.0
+Lebanon,Green Tea,True,Import,685469.0,89.0
+Lesotho,Green Tea,True,Import,143652.8,550.0
+Liberia,Green Tea,True,Import,283772.74,132.0
+Lithuania,Green Tea,True,Import,3088874.0,243.0
+Luxembourg,Green Tea,True,Import,1461211.72,59.0
+Macao,Green Tea,True,Import,3064898.91,116.0
+Macedonia,Green Tea,True,Import,193628.84,21.0
+Madagascar,Green Tea,True,Import,34930.17,7.0
+Malawi,Green Tea,True,Import,6735.27,5.0
+Malaysia,Green Tea,True,Import,26738645.0,5203.0
+Maldives,Green Tea,True,Import,410780.79,118.0
+Malta,Green Tea,True,Import,378065.52,62.0
+Mauritania,Green Tea,True,Import,22451241.0,17049.0
+Mauritius,Green Tea,True,Import,533652.44,30.0
+Mexico,Green Tea,True,Import,5131278.0,747.0
+Mongolia,Green Tea,True,Import,2525730.78,1820.0
+Montenegro,Green Tea,True,Import,154603.63,12.0
+Montserrat,Green Tea,True,Import,12682.66,1.0
+Morocco,Green Tea,True,Import,249087208.5,80877.0
+Mozambique,Green Tea,True,Import,482572.56,66.0
+Myanmar,Green Tea,True,Import,151470.88,14.0
+Namibia,Green Tea,True,Import,611681.91,128.0
+Nepal,Green Tea,True,Import,76628.93,18.0
+Netherlands,Green Tea,True,Import,40524319.0,4275.0
+New Zealand,Green Tea,True,Import,919074.51,109.0
+Nicaragua,Green Tea,True,Import,571149.98,36.0
+Niger,Green Tea,True,Import,6395420.5,7902.0
+Nigeria,Green Tea,True,Import,2109150.28,2735.0
+Norway,Green Tea,True,Import,4162154.48,162.0
+Oman,Green Tea,True,Import,2319401.75,205.0
+Pakistan,Green Tea,True,Import,13895517.31,6495.0
+Panama,Green Tea,True,Import,696484.0,78.0
+Paraguay,Green Tea,True,Import,250187.74,45.0
+Peru,Green Tea,True,Import,800155.33,168.0
+Philippines,Green Tea,True,Import,8528965.0,739.0
+Poland,Green Tea,True,Import,20691136.0,5569.0
+Portugal,Green Tea,True,Import,3855287.94,513.0
+Qatar,Green Tea,True,Import,2696473.44,168.0
+Republic of Korea,Green Tea,True,Import,711049.0,25.0
+Republic of Moldova,Green Tea,True,Import,1435618.0,147.0
+Romania,Green Tea,True,Import,3572878.38,316.0
+Rwanda,Green Tea,True,Import,14933.72,5.0
+Saint Vincent and the Grenadines,Green Tea,True,Import,29804.68,3.0
+Samoa,Green Tea,True,Import,239012.13,89.0
+Sao Tome and Principe,Green Tea,True,Import,11025.48,1.0
+Saudi Arabia,Green Tea,True,Import,13597318.0,1871.0
+Senegal,Green Tea,True,Import,11251863.56,7667.0
+Serbia,Green Tea,True,Import,531342.0,86.0
+Seychelles,Green Tea,True,Import,154301.45,25.0
+Singapore,Green Tea,True,Import,18850842.0,1197.0
+Slovakia,Green Tea,True,Import,2275088.44,221.0
+Slovenia,Green Tea,True,Import,1112103.06,74.0
+South Africa,Green Tea,True,Import,2545199.19,744.0
+Spain,Green Tea,True,Import,26317761.0,3234.0
+Sri Lanka,Green Tea,True,Import,6952989.81,2259.0
+State of Palestine,Green Tea,True,Import,398708.59,34.0
+Suriname,Green Tea,True,Import,124413.27,20.0
+Swaziland,Green Tea,True,Import,96463.41,44.0
+Sweden,Green Tea,True,Import,6222210.38,434.0
+Switzerland,Green Tea,True,Import,9693946.5,422.0
+Tajikistan,Green Tea,True,Import,3577534.0,3310.0
+Tanzania,Green Tea,True,Import,42554.45,21.0
+Thailand,Green Tea,True,Import,10315245.5,4716.0
+Timor-Leste,Green Tea,True,Import,150314.39,39.0
+Togo,Green Tea,True,Import,205884.62,
+Trinidad and Tobago,Green Tea,True,Import,774222.31,96.0
+Tunisia,Green Tea,True,Import,4985291.6,2684.0
+Türkiye,Green Tea,True,Import,681127.0,66.0
+Uganda,Green Tea,True,Import,119793.2,21.0
+Ukraine,Green Tea,True,Import,8054299.5,1791.0
+United Arab Emirates,Green Tea,True,Import,21079445.0,5627.0
+United Kingdom,Green Tea,True,Import,30808563.0,3059.0
+United States of America,Green Tea,True,Import,199912512.0,16619.0
+Uruguay,Green Tea,True,Import,166286.52,22.0
+Uzbekistan,Green Tea,True,Import,30154041.0,25679.0
+Vietnam,Green Tea,True,Import,8995836.75,933.0
+Zambia,Green Tea,True,Import,99175.29,99.0
+Zimbabwe,Green Tea,True,Import,58782.17,17.0
+Italy,Green Tea,True,Re-Export,14317.55,4.0
+Jamaica,Green Tea,True,Re-Export,528.37,0.0
+Jordan,Green Tea,True,Re-Export,92957.77,39.0
+Kuwait,Green Tea,True,Re-Export,73835.0,9.0
+Lao People's Democratic Republic,Green Tea,True,Re-Export,902000.0,2255.0
+Lesotho,Green Tea,True,Re-Export,187.59,0.0
+Luxembourg,Green Tea,True,Re-Export,44.79,0.0
+Namibia,Green Tea,True,Re-Export,1362.29,1.0
+New Zealand,Green Tea,True,Re-Export,33238.59,8.0
+Oman,Green Tea,True,Re-Export,223890.74,66.0
+Panama,Green Tea,True,Re-Export,3345.0,0.0
+Republic of Moldova,Green Tea,True,Re-Export,10267.0,0.0
+Rwanda,Green Tea,True,Re-Export,30.33,0.0
+Saudi Arabia,Green Tea,True,Re-Export,59900.8,4.0
+South Africa,Green Tea,True,Re-Export,27717.86,1.0
+Sri Lanka,Green Tea,True,Re-Export,67.79,0.0
+Thailand,Green Tea,True,Re-Export,59519.1,90.0
+Trinidad and Tobago,Green Tea,True,Re-Export,31989.53,4.0
+United Arab Emirates,Green Tea,True,Re-Export,3864545.5,843.0
+United States of America,Green Tea,True,Re-Export,6537734.0,1368.0
+Italy,Green Tea,True,Re-Export,3047.38,1.0
+Jamaica,Green Tea,True,Re-Export,866.93,0.0
+Kuwait,Green Tea,True,Re-Export,945569.0,123.0
+Lebanon,Green Tea,True,Re-Export,9219.0,0.0
+Lesotho,Green Tea,True,Re-Export,354.27,5.0
+Luxembourg,Green Tea,True,Re-Export,1923.46,0.0
+Malawi,Green Tea,True,Re-Export,34840.56,17.0
+Namibia,Green Tea,True,Re-Export,452.98,0.0
+New Zealand,Green Tea,True,Re-Export,49952.72,3.0
+Oman,Green Tea,True,Re-Export,220262.66,40.0
+Panama,Green Tea,True,Re-Export,31344.0,1.0
+Republic of Moldova,Green Tea,True,Re-Export,3122.0,0.0
+Rwanda,Green Tea,True,Re-Export,407.72,1.0
+Saudi Arabia,Green Tea,True,Re-Export,39325.6,3.0
+South Africa,Green Tea,True,Re-Export,122.35,0.0
+Sri Lanka,Green Tea,True,Re-Export,2808040.88,284.0
+Thailand,Green Tea,True,Re-Export,132496.16,180.0
+Trinidad and Tobago,Green Tea,True,Re-Export,387219.01,59.0
+United Arab Emirates,Green Tea,True,Re-Export,6801274.44,1467.0
+United States of America,Green Tea,True,Re-Export,4437778.0,950.0
+Jamaica,Green Tea,True,Re-Export,75.35,0.0
+Jordan,Green Tea,True,Re-Export,59761.97,5.0
+Kenya,Green Tea,True,Re-Export,3428.03,1.0
+Kuwait,Green Tea,True,Re-Export,112792.0,56.0
+Lao People's Democratic Republic,Green Tea,True,Re-Export,713864.0,1765.0
+Lebanon,Green Tea,True,Re-Export,4006.0,0.0
+Lesotho,Green Tea,True,Re-Export,1290.77,7.0
+Luxembourg,Green Tea,True,Re-Export,172.14,0.0
+Macao,Green Tea,True,Re-Export,6130.51,1.0
+Mauritius,Green Tea,True,Re-Export,9268.13,0.0
+Namibia,Green Tea,True,Re-Export,602.52,0.0
+New Zealand,Green Tea,True,Re-Export,24030.98,1.0
+Oman,Green Tea,True,Re-Export,12114.43,1.0
+Pakistan,Green Tea,True,Re-Export,1412.54,0.0
+Republic of Moldova,Green Tea,True,Re-Export,5929.0,0.0
+Rwanda,Green Tea,True,Re-Export,2184.62,2.0
+Saint Vincent and the Grenadines,Green Tea,True,Re-Export,50.31,0.0
+Saudi Arabia,Green Tea,True,Re-Export,128948.27,42.0
+South Africa,Green Tea,True,Re-Export,933.98,0.0
+Spain,Green Tea,True,Re-Export,258.06,0.0
+Sri Lanka,Green Tea,True,Re-Export,1335.2,0.0
+Thailand,Green Tea,True,Re-Export,27776.01,5.0
+Togo,Green Tea,True,Re-Export,9215.12,1.0
+Trinidad and Tobago,Green Tea,True,Re-Export,9487.57,1.0
+United Arab Emirates,Green Tea,True,Re-Export,4656989.13,1271.0
+United States of America,Green Tea,True,Re-Export,5698476.0,1214.0
+Zambia,Green Tea,True,Re-Export,1390.94,0.0
+Jamaica,Green Tea,True,Re-Export,28004.62,10.0
+Jordan,Green Tea,True,Re-Export,5542.18,0.0
+Kuwait,Green Tea,True,Re-Export,35090.7,6.0
+Lebanon,Green Tea,True,Re-Export,1800.0,0.0
+Luxembourg,Green Tea,True,Re-Export,1368.95,0.0
+Macao,Green Tea,True,Re-Export,3988.37,0.0
+Mauritius,Green Tea,True,Re-Export,3750.31,0.0
+Namibia,Green Tea,True,Re-Export,2102.83,1.0
+New Zealand,Green Tea,True,Re-Export,650488.7,20.0
+Oman,Green Tea,True,Re-Export,20728.22,3.0
+Republic of Moldova,Green Tea,True,Re-Export,6501.0,0.0
+Rwanda,Green Tea,True,Re-Export,1112.43,2.0
+Saint Vincent and the Grenadines,Green Tea,True,Re-Export,10.06,0.0
+Saudi Arabia,Green Tea,True,Re-Export,24665.87,8.0
+South Africa,Green Tea,True,Re-Export,15101.69,3.0
+Sri Lanka,Green Tea,True,Re-Export,299.19,0.0
+Thailand,Green Tea,True,Re-Export,7839.18,0.0
+United Arab Emirates,Green Tea,True,Re-Export,6886228.88,2521.0
+United States of America,Green Tea,True,Re-Export,4731406.0,918.0
+Zambia,Green Tea,True,Re-Export,3383.62,3.0
